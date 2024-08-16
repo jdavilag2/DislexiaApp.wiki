@@ -1,6 +1,6 @@
 ## Enunciado del Proyecto
 
-**TrackSplitter** es una aplicación móvil innovadora que permite a los usuarios separar las voces y los instrumentos de cualquier canción. A continuación se presentan los escenarios funcionales clave de la aplicación:
+**TrackSplitter** es una aplicación móvil que permite a los usuarios separar las voces y los instrumentos de cualquier canción. A continuación se presentan los escenarios funcionales clave de la aplicación:
 
 ### • Cargar una Canción
 - **Función**: Permitir al usuario cargar una canción desde su dispositivo o desde una fuente en línea.
