@@ -5,7 +5,7 @@
 | **Nombre**              | **Correo**                  | **Rol**           |
 |-------------------------|-----------------------------|-------------------|
 | Juan Sebastian Davila Galvis               | tu.email@example.com        | Desarrollador     |
-| Giovanny Alexander Brice¤o Riveros     | profesor.email@example.com  | Asesor           |
+| Giovanny Alexander Brice¤o Riveros     | gbricenor@ucentral.edu.co  | Asesor           |
 
 ## Descripción General
 
