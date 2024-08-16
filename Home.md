@@ -4,7 +4,7 @@
 
 | **Nombre**              | **Correo**                  | **Rol**           |
 |-------------------------|-----------------------------|-------------------|
-| Tu Nombre               | tu.email@example.com        | Desarrollador     |
+| Juan Sebastian Davila Galvis               | tu.email@example.com        | Desarrollador     |
 | Nombre del Profesor     | profesor.email@example.com  | Asesor           |
 
 ## Descripción General
