@@ -35,5 +35,5 @@
 
 - **Carga**: Un Usuario carga una Canción en la aplicación.
 - **Procesamiento**: La Canción seleccionada por el Usuario pasa por un proceso de Separación, en el que se elige separar voces o instrumentos.
-- **Resultado**: El resultado del procesamiento es un archivo separado (voces o instrumentos) que el Usuario puede guardar o compartir.
+- **Resultado**: El resultado del procesamiento es un archivo separado (voces o instrumentos) que el Usuario puede guardar o compartir..
 
