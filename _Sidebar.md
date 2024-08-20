@@ -1,6 +1,6 @@
 # TrackSplitter
 
-Bienvenido a la documentación de **TrackSplitter**. Usa los enlaces a continuación para navegar por el contenido del Wiki.
+Bienvenido a la documentación de **TrackSplitter**. Usa los enlaces a continuación para navegar por el contenido del Wiki..
 
 ## Navegación
 
