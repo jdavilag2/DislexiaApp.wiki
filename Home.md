@@ -9,4 +9,4 @@
 
 ## Descripción General
 
-**TrackSplitter** es una aplicación móvil que permite separar las voces y los instrumentos de cualquier canción, ofreciendo a los usuarios pistas de audio personalizadas para sus proyectos creativos..
+**TrackSplitter** es una aplicación móvil que permite separar las voces y los instrumentos de cualquier canción, ofreciendo a los usuarios pistas de audio personalizadas para sus proyectos creativos.
