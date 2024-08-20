@@ -16,6 +16,6 @@
 
 5. **Guardar y Compartir**: La aplicación permite guardar la pista resultante en diversos formatos de audio y compartirla en redes sociales y otras plataformas. Esto ofrece a los usuarios flexibilidad para utilizar y distribuir su música modificada.
 
-6. **Interfaz Amigable**: Interfaz intuitiva que guía a los usuarios a través de cada etapa del proceso. La aplicación proporciona instrucciones claras y una navegación sencilla para garantizar una experiencia de usuario fluida.
+6. **Interfaz Amigable**: Interfaz intuitiva que guía a los usuarios a través de cada etapa del proceso. La aplicación proporciona instrucciones claras y una navegación sencilla para garantizar una experiencia de usuario fluida..
 
 
