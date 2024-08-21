@@ -1,4 +1,4 @@
-# Requerimientos del Proyecto TrackSplitter
+# Requerimientos
 
 ## Requerimientos
 
