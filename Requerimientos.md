@@ -46,12 +46,7 @@
 | **Descripción** | La aplicación debe contar con una interfaz que guíe al usuario a través de cada etapa del proceso. |
 | **Especificaciones** | - Utilizar colores y tipografías que mejoren la accesibilidad.<br>- Proveer indicaciones claras para cada paso del proceso.<br>- Diseñar una experiencia de usuario coherente y fácil de navegar. |
 
-| **Código** | **RQ-10: Rendimiento y Eficiencia** |
-|--------|-------------------------------------|
-| **Descripción** | La aplicación debe ser eficiente en términos de uso de recursos y tiempo de procesamiento. |
-| **Especificaciones** | - Asegurar que la aplicación funcione de manera fluida en dispositivos móviles con recursos limitados. |
-
-| **Código** | **RQ-11: Compatibilidad y Pruebas** |
+| **Código** | **RQ-10: Compatibilidad y Pruebas** |
 |--------|-------------------------------------|
 | **Descripción** | La aplicación debe ser compatible con las versiones más comunes de Android. |
 | **Especificaciones** | - Probar la aplicación en múltiples dispositivos con diferentes versiones de Android.<br>- Asegurar que la aplicación funcione sin errores en al menos el 90% de los dispositivos testeados. |
