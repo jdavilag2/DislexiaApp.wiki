@@ -1,4 +1,3 @@
-# Requerimientos
 
 ## Requerimientos
 
