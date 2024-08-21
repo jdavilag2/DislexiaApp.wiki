@@ -5,7 +5,7 @@
 | **Código** | **RQ-01: Autenticación de Usuarios** |
 |--------|--------------------------------------|
 | **Descripción** | El sistema debe permitir a los usuarios registrarse, iniciar sesión y gestionar su cuenta para acceder a las funciones de la aplicación. |
-| **Especificaciones** | - Implementar un sistema de registro y autenticación con correo electrónico y contraseña.<br>- Ofrecer opciones para recuperar la contraseña en caso de olvido.<br>- Permitir a los usuarios actualizar su perfil y configurar opciones de privacidad.<br>- Asegurar la protección de la información de los usuarios mediante cifrado de datos y prácticas de seguridad robustas. |
+| **Especificaciones** | - Implementar un sistema de registro y autenticación con correo electrónico y contraseña.<br>- Ofrecer opciones para recuperar la contraseña en caso de olvido.<br>- Permitir a los usuarios actualizar su perfil y configurar opciones de privacidad.
 
 | **Código** | **RQ-02: Base de Datos** |
 |--------|--------------------------|
@@ -24,17 +24,17 @@
 
 | **Código** | **RQ-05: Procesamiento de la Canción** |
 |--------|----------------------------------------|
-| **Descripción** | El sistema debe realizar la separación de las voces o instrumentos de la canción seleccionada utilizando algoritmos avanzados. |
-| **Especificaciones** | - El procesamiento debe realizarse en menos de 5 minutos para archivos de hasta 5 minutos de duración.<br>- Mostrar un indicador de progreso al usuario durante el procesamiento.<br>- Permitir al usuario cancelar el procesamiento en cualquier momento. |
+| **Descripción** | El sistema debe realizar la separación de las voces o instrumentos de la canción seleccionada utilizando algoritmos. |
+| **Especificaciones** | - Mostrar un indicador de progreso al usuario durante el procesamiento.<br>- Permitir al usuario cancelar el procesamiento en cualquier momento. |
 
 | **Código** | **RQ-06: Reproducción del Resultado** |
 |--------|--------------------------------------|
 | **Descripción** | El usuario debe poder reproducir el resultado de la canción procesada directamente en la aplicación. |
-| **Especificaciones** | - Proveer controles básicos de reproducción (play, pause, stop).<br>- Mostrar detalles del archivo procesado, como nombre, duración y tipo de separación realizada. |
+| **Especificaciones** | - Proveer controles básicos de reproducción (reproducir, pausar, detener).<br>- Mostrar detalles del archivo procesado, como nombre, duración y tipo de separación realizada. |
 
 | **Código** | **RQ-07: Guardar y Compartir Resultados** |
 |--------|------------------------------------------|
-| **Descripción** | La aplicación debe permitir a los usuarios guardar el archivo de audio procesado en su dispositivo y compartirlo a través de redes sociales o servicios de mensajería. |
+| **Descripción** | La aplicación debe permitir a los usuarios guardar el archivo de audio procesado en su dispositivo y compartirlo a través de redes sociales. |
 | **Especificaciones** | - Ofrecer opciones para guardar en varios formatos (MP3, WAV).<br>- Integrar con plataformas como WhatsApp, Facebook, Instagram, y otras.<br>- Proveer la opción de renombrar el archivo antes de guardarlo o compartirlo. |
 
 | **Código** | **RQ-08: Gestión de Archivos en la Aplicación** |
@@ -44,15 +44,15 @@
 
 | **Código** | **RQ-09: Interfaz de Usuario** |
 |--------|-------------------------------|
-| **Descripción** | La aplicación debe contar con una interfaz de usuario intuitiva y amigable que guíe al usuario a través de cada etapa del proceso. |
+| **Descripción** | La aplicación debe contar con una interfaz que guíe al usuario a través de cada etapa del proceso. |
 | **Especificaciones** | - Utilizar colores y tipografías que mejoren la accesibilidad.<br>- Proveer indicaciones claras para cada paso del proceso.<br>- Diseñar una experiencia de usuario coherente y fácil de navegar. |
 
 | **Código** | **RQ-10: Rendimiento y Eficiencia** |
 |--------|-------------------------------------|
 | **Descripción** | La aplicación debe ser eficiente en términos de uso de recursos y tiempo de procesamiento. |
-| **Especificaciones** | - Optimizar el uso de la memoria y la CPU para evitar que la aplicación se ralentice.<br>- Asegurar que la aplicación funcione de manera fluida en dispositivos móviles con recursos limitados. |
+| **Especificaciones** | - Asegurar que la aplicación funcione de manera fluida en dispositivos móviles con recursos limitados. |
 
 | **Código** | **RQ-11: Compatibilidad y Pruebas** |
 |--------|-------------------------------------|
 | **Descripción** | La aplicación debe ser compatible con las versiones más comunes de Android e iOS. |
-| **Especificaciones** | - Probar la aplicación en múltiples dispositivos con diferentes versiones de Android e iOS.<br>- Asegurar que la aplicación funcione sin errores en al menos el 90% de los dispositivos testeados. |
+| **Especificaciones** | - Probar la aplicación en múltiples dispositivos con diferentes versiones de Android.<br>- Asegurar que la aplicación funcione sin errores en al menos el 90% de los dispositivos testeados. |
