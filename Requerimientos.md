@@ -54,5 +54,5 @@
 
 | **Código** | **RQ-11: Compatibilidad y Pruebas** |
 |--------|-------------------------------------|
-| **Descripción** | La aplicación debe ser compatible con las versiones más comunes de Android e iOS. |
+| **Descripción** | La aplicación debe ser compatible con las versiones más comunes de Android. |
 | **Especificaciones** | - Probar la aplicación en múltiples dispositivos con diferentes versiones de Android.<br>- Asegurar que la aplicación funcione sin errores en al menos el 90% de los dispositivos testeados. |
