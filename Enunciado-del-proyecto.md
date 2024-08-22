@@ -11,7 +11,7 @@
 
 2. **Selección del Tipo de Separación**: Una vez que la canción está cargada, la aplicación ofrece opciones para separar las voces o los instrumentos. Esta funcionalidad está diseñada para ser simple y clara, permitiendo a los usuarios hacer su selección con facilidad.
 
-3. **Procesamiento Eficiente**: TrackSplitter utiliza algoritmos para separar las voces e instrumentos.
+3. **Procesamiento**: TrackSplitter utiliza algoritmos para separar las voces e instrumentos.
 
 4. **Reproducción y Evaluación**: Los usuarios pueden reproducir la canción procesada directamente desde la aplicación para evaluar la calidad de la separación realizada. La reproducción incluye controles básicos para facilitar la escucha y revisión del resultado.
 
