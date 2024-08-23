@@ -1,49 +1,12 @@
+## Historias de Usuario
 
-| **Identificador** | **HU001**                                              |
-|--------|--------------------------------------------------------|
-| **Nombre**            | Registro de Usuario                                  |
-| **Descripción**       | Como usuario, quiero poder registrarme en la aplicación para acceder a sus funciones personalizadas. |
-| **Criterios de Aceptación** | - El sistema debe requerir un correo electrónico y contraseña válidos para el registro.<br> - La contraseña debe tener un mínimo de 8 caracteres, incluyendo letras y números.<br>- El sistema debe enviar un correo de verificación tras el registro.<br>- El sistema debe informar al usuario si el correo ya está en uso. |
-
-| **Identificador** | **HU002**                                              |
-|--------|--------------------------------------------------------|
-| **Nombre**            | Inicio de Sesión                                     |
-| **Descripción**       | Como usuario, quiero iniciar sesión en la aplicación para acceder a mis datos guardados. |
-| **Criterios de Aceptación** | - El sistema debe requerir un correo electrónico y contraseña válidos.<br>- El sistema debe mostrar un mensaje de error si las credenciales no son correctas.<br>- El sistema debe permitir la recuperación de la contraseña en caso de olvido.<br> - El sistema debe bloquear la cuenta tras 5 intentos fallidos. |
-
-| **Identificador**    | HU003                                                   |
-|-----------|----------------------------------------------------------|
-| **Nombre**| Carga de Canciones                                       |
-| **Descripción** | Como usuario, quiero cargar canciones en la aplicación para procesarlas. |
-| **Criterios de Aceptación** | - Debe soportar archivos en formato MP3, WAV y AAC. <br> - El archivo debe tener un tamaño máximo de 100MB. <br> - El sistema debe notificar al usuario si el formato de archivo no es compatible. <br> - El sistema debe validar que el archivo no esté vacío o corrupto. <br> - El sistema debe mostrar un indicador de carga durante la subida. |
-
-| **Identificador**    | HU004                                                   |
-|-----------|----------------------------------------------------------|
-| **Nombre**| Selección del Tipo de Separación                         |
-| **Descripción** | Como usuario, quiero seleccionar el tipo de separación (voces o instrumentos) para procesar la canción. |
-| **Criterios de Aceptación** | - Debe existir una opción clara para elegir entre separar voces o instrumentos. <br> - El sistema debe recordar la selección si el usuario decide procesar otra canción de inmediato. <br> - La opción seleccionada debe ser visible y modificable antes de iniciar el procesamiento. |
-
-| **Identificador**    | HU005                                                   |
-|-----------|----------------------------------------------------------|
-| **Nombre**| Procesamiento de la Canción                              |
-| **Descripción** | Como usuario, quiero que la aplicación procese la canción seleccionada para separar voces o instrumentos. |
-| **Criterios de Aceptación** | - El sistema debe mostrar un indicador de progreso durante el procesamiento. <br> - El usuario debe poder cancelar el procesamiento en cualquier momento. <br> - El sistema debe notificar al usuario si el procesamiento falla. |
-
-| **Identificador**    | HU006                                                   |
-|-----------|----------------------------------------------------------|
-| **Nombre**| Reproducción del Resultado                               |
-| **Descripción** | Como usuario, quiero reproducir el resultado del procesamiento directamente en la aplicación. |
-| **Criterios de Aceptación** | - Los controles de reproducción deben incluir reproducir, pausar y detener. <br> - Debe mostrar detalles del archivo procesado, como nombre, duración y tipo de separación realizada. <br> - El sistema debe notificar al usuario si el archivo no se puede reproducir debido a un error. |
-
-| **Identificador**    | HU007                                                   |
-|-----------|----------------------------------------------------------|
-| **Nombre**| Guardar y Compartir Resultados                           |
-| **Descripción** | Como usuario, quiero guardar y compartir el archivo procesado en mi dispositivo o redes sociales. |
-| **Criterios de Aceptación** | - Debe permitir guardar el archivo en formato MP3 o WAV. <br> - Debe integrarse con plataformas como WhatsApp, Facebook e Instagram para compartir el archivo. <br> - El sistema debe validar que el archivo guardado no esté vacío o corrupto. <br> - Debe permitir renombrar el archivo antes de guardarlo o compartirlo. |
-
-| **Identificador**    | HU008                                                   |
-|-----------|----------------------------------------------------------|
-| **Nombre**| Gestión de Archivos                                      |
-| **Descripción** | Como usuario, quiero gestionar (eliminar, renombrar) mis archivos procesados dentro de la aplicación. |
-| **Criterios de Aceptación** | - Debe permitir ver todos los archivos procesados en una interfaz de gestión. <br> - Debe permitir la eliminación múltiple de archivos con confirmación previa. <br> - El sistema debe advertir al usuario si intenta eliminar un archivo que está en uso. <br> - Debe permitir renombrar archivos con validación para evitar duplicados. |
-
+| **Código** | **Nombre**                      | **Descripción**                                                                                                                                                           | **Responsable** |
+|------------|---------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
+| HU001      | Registro de Usuario             | Como usuario, quiero registrarme en la aplicación proporcionando un correo electrónico y una contraseña válidos para poder acceder a las funciones personalizadas. El sistema debe enviar un correo de verificación y notificar si el correo ya está en uso. | @jdavilag2      |
+| HU002      | Inicio de Sesión                | Como usuario, quiero iniciar sesión en la aplicación usando mi correo electrónico y contraseña para acceder a mis datos guardados. El sistema debe manejar errores de credenciales y permitir la recuperación de contraseña. | @jdavilag2      |
+| HU003      | Carga de Canciones               | Como usuario, quiero cargar canciones en la aplicación para procesarlas. La aplicación debe aceptar formatos MP3, WAV y AAC y notificar errores en el formato o tamaño del archivo, además de mostrar un indicador de carga. | @jdavilag2      |
+| HU004      | Selección del Tipo de Separación | Como usuario, quiero seleccionar si quiero separar voces o instrumentos de la canción para procesarla adecuadamente. La aplicación debe permitir elegir y recordar esta selección antes de iniciar el procesamiento. | @jdavilag2      |
+| HU005      | Procesamiento de la Canción      | Como usuario, quiero que la aplicación procese la canción según mi selección de separación para obtener el archivo deseado. La aplicación debe mostrar un indicador de progreso y permitir cancelar el procesamiento. | @jdavilag2      |
+| HU006      | Reproducción del Resultado       | Como usuario, quiero reproducir el resultado del procesamiento de la canción directamente en la aplicación. La aplicación debe ofrecer controles de reproducción y mostrar detalles del archivo procesado. | @jdavilag2      |
+| HU007      | Guardar y Compartir Resultados   | Como usuario, quiero guardar y compartir el archivo procesado en mi dispositivo o en redes sociales. La aplicación debe permitir guardar en formatos MP3 o WAV, compartir en plataformas sociales y renombrar el archivo si es necesario. | @jdavilag2      |
+| HU008      | Gestión de Archivos              | Como usuario, quiero gestionar mis archivos procesados dentro de la aplicación, incluyendo opciones para eliminar o renombrar múltiples archivos a la vez. La aplicación debe mostrar una lista de archivos con opciones de gestión. | @jdavilag2      |
