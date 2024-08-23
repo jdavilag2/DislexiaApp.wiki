@@ -1,3 +1,17 @@
+
+| **ID** | **HU001**                                              |
+|--------|--------------------------------------------------------|
+| **Nombre**            | Registro de Usuario                                  |
+| **Descripción**       | Como usuario, quiero poder registrarme en la aplicación para acceder a sus funciones personalizadas. |
+| **Criterios de Aceptación** | - El sistema debe requerir un correo electrónico y contraseña válidos para el registro.<br>- El sistema debe enviar un correo de verificación tras el registro.<br>- El sistema debe informar al usuario si el correo ya está en uso. |
+
+| **ID** | **HU002**                                              |
+|--------|--------------------------------------------------------|
+| **Nombre**            | Inicio de Sesión                                     |
+| **Descripción**       | Como usuario, quiero iniciar sesión en la aplicación para acceder a mis datos guardados. |
+| **Criterios de Aceptación** | - El sistema debe requerir un correo electrónico y contraseña válidos.<br>- El sistema debe mostrar un mensaje de error si las credenciales no son correctas.<br>- El sistema debe permitir la recuperación de la contraseña en caso de olvido. |
+
+
 | **ID**    | HU001                                                   |
 |-----------|----------------------------------------------------------|
 | **Nombre**| Registro y Autenticación de Usuarios                     |
@@ -20,7 +34,7 @@
 |-----------|----------------------------------------------------------|
 | **Nombre**| Procesamiento de la Canción                              |
 | **Descripción** | Como usuario, quiero que la aplicación procese la canción seleccionada para separar voces o instrumentos. |
-| **Criterios de Aceptación** | - El procesamiento debe completarse en menos de 5 minutos para archivos de hasta 5 minutos de duración. <br> - El sistema debe mostrar un indicador de progreso durante el procesamiento. <br> - El usuario debe poder cancelar el procesamiento en cualquier momento. <br> - El sistema debe notificar al usuario si el procesamiento falla. |
+| **Criterios de Aceptación** | - El sistema debe mostrar un indicador de progreso durante el procesamiento. <br> - El usuario debe poder cancelar el procesamiento en cualquier momento. <br> - El sistema debe notificar al usuario si el procesamiento falla. |
 
 | **ID**    | HU005                                                   |
 |-----------|----------------------------------------------------------|
@@ -40,14 +54,3 @@
 | **Descripción** | Como usuario, quiero gestionar (eliminar, renombrar) mis archivos procesados dentro de la aplicación. |
 | **Criterios de Aceptación** | - Debe permitir ver todos los archivos procesados en una interfaz de gestión. <br> - Debe permitir la eliminación múltiple de archivos con confirmación previa. <br> - El sistema debe advertir al usuario si intenta eliminar un archivo que está en uso. <br> - Debe permitir renombrar archivos con validación para evitar duplicados. |
 
-| **ID**    | HU008                                                   |
-|-----------|----------------------------------------------------------|
-| **Nombre**| Interfaz de Usuario                                      |
-| **Descripción** | Como usuario, quiero una interfaz intuitiva que me guíe fácilmente a través del proceso de separación. |
-| **Criterios de Aceptación** | - La interfaz debe ser fácil de navegar con indicaciones claras en cada paso. <br> - La interfaz debe utilizar colores y tipografías que faciliten la lectura. <br> - La interfaz debe ser coherente y accesible en todos los dispositivos soportados. |
-
-| **ID**    | HU009                                                   |
-|-----------|----------------------------------------------------------|
-| **Nombre**| Compatibilidad en Dispositivos                           |
-| **Descripción** | Como usuario, quiero que la aplicación funcione en mi dispositivo Android o iOS sin problemas. |
-| **Criterios de Aceptación** | - La aplicación debe ser compatible con las versiones más comunes de Android e iOS. <br> - La aplicación debe funcionar sin errores en la mayoría de los dispositivos testeados. |
