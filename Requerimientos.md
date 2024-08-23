@@ -1,52 +1,14 @@
-
 ## Requerimientos
 
-| **Código** | **RQ-01: Autenticación de Usuarios** |
-|--------|--------------------------------------|
-| **Descripción** | El sistema debe permitir a los usuarios registrarse, iniciar sesión y gestionar su cuenta para acceder a las funciones de la aplicación. |
-| **Especificaciones** | - Implementar un sistema de registro y autenticación con correo electrónico y contraseña.<br>- Ofrecer opciones para recuperar la contraseña en caso de olvido.<br>- Permitir a los usuarios actualizar su perfil y configurar opciones de privacidad.
-
-| **Código** | **RQ-02: Base de Datos** |
-|--------|--------------------------|
-| **Descripción** | El sistema debe utilizar una base de datos para almacenar y gestionar la información de los usuarios, canciones cargadas y resultados procesados. |
-| **Especificaciones** | - Almacenar información de usuarios, incluyendo credenciales, perfiles y configuraciones.<br>- Mantener un registro de las canciones cargadas y sus metadatos.<br>- Guardar los archivos de audio procesados junto con información sobre el tipo de separación realizado.<br>- Implementar funciones para la recuperación, actualización y eliminación de datos. |
-
-| **Código** | **RQ-03: Carga de Canciones** |
-|--------|-------------------------------|
-| **Descripción** | El sistema debe permitir a los usuarios cargar canciones en diversos formatos, como MP3, WAV y AAC, desde su dispositivo móvil. |
-| **Especificaciones** | - Soportar archivos de audio de hasta 100MB.<br>- Verificar la compatibilidad del formato del archivo antes de la carga.<br>- Notificar al usuario en caso de error al cargar el archivo. |
-
-| **Código** | **RQ-04: Selección del Tipo de Separación** |
-|--------|-------------------------------------------|
-| **Descripción** | El usuario debe poder seleccionar si desea separar las voces o los instrumentos de la canción cargada. |
-| **Especificaciones** | - Presentar opciones claras y accesibles para la selección de voces o instrumentos.<br>- La selección debe realizarse antes de iniciar el procesamiento. |
-
-| **Código** | **RQ-05: Procesamiento de la Canción** |
-|--------|----------------------------------------|
-| **Descripción** | El sistema debe realizar la separación de las voces o instrumentos de la canción seleccionada utilizando algoritmos. |
-| **Especificaciones** | - Mostrar un indicador de progreso al usuario durante el procesamiento.<br>- Permitir al usuario cancelar el procesamiento en cualquier momento. |
-
-| **Código** | **RQ-06: Reproducción del Resultado** |
-|--------|--------------------------------------|
-| **Descripción** | El usuario debe poder reproducir el resultado de la canción procesada directamente en la aplicación. |
-| **Especificaciones** | - Proveer controles básicos de reproducción (reproducir, pausar, detener).<br>- Mostrar detalles del archivo procesado, como nombre, duración y tipo de separación realizada. |
-
-| **Código** | **RQ-07: Guardar y Compartir Resultados** |
-|--------|------------------------------------------|
-| **Descripción** | La aplicación debe permitir a los usuarios guardar el archivo de audio procesado en su dispositivo y compartirlo a través de redes sociales. |
-| **Especificaciones** | - Ofrecer opciones para guardar en varios formatos (MP3, WAV).<br>- Integrar con plataformas como WhatsApp, Facebook, Instagram, y otras.<br>- Proveer la opción de renombrar el archivo antes de guardarlo o compartirlo. |
-
-| **Código** | **RQ-08: Gestión de Archivos en la Aplicación** |
-|--------|-------------------------------------------------|
-| **Descripción** | Los usuarios deben poder gestionar (eliminar, renombrar) los archivos de audio procesados dentro de la aplicación. |
-| **Especificaciones** | - Implementar una interfaz de gestión que permita ver todos los archivos procesados.<br>- Proveer opciones de eliminación múltiple y renombrado. |
-
-| **Código** | **RQ-09: Interfaz de Usuario** |
-|--------|-------------------------------|
-| **Descripción** | La aplicación debe contar con una interfaz que guíe al usuario a través de cada etapa del proceso. |
-| **Especificaciones** | - Utilizar colores y tipografías que mejoren la accesibilidad.<br>- Proveer indicaciones claras para cada paso del proceso.<br>- Diseñar una experiencia de usuario coherente y fácil de navegar. |
-
-| **Código** | **RQ-10: Compatibilidad y Pruebas** |
-|--------|-------------------------------------|
-| **Descripción** | La aplicación debe ser compatible con las versiones más comunes de Android. |
-| **Especificaciones** | - Probar la aplicación en múltiples dispositivos con diferentes versiones de Android.<br>- Asegurar que la aplicación funcione sin errores en al menos la mayoría de los dispositivos testeados. |
+| **Código** | **Descripción**                                                                                   | **Rol**      | **Usuario Funcional** |
+|------------|---------------------------------------------------------------------------------------------------|--------------|------------------------|
+| RQ-01       | **Autenticación de Usuarios**: El sistema debe permitir a los usuarios registrarse, iniciar sesión y gestionar su cuenta para acceder a todas las funcionalidades de la aplicación. Debe incluir un proceso de registro seguro que verifique la validez del correo electrónico y la fortaleza de la contraseña. Además, debe proporcionar opciones para recuperar la contraseña en caso de olvido y permitir a los usuarios actualizar su perfil y configurar sus opciones de privacidad. | @jdavilag2   | Usuario                |
+| RQ-02       | **Base de Datos**: El sistema debe contar con una base de datos robusta para almacenar y gestionar la información relacionada con los usuarios, las canciones cargadas y los resultados procesados. Esto incluye la gestión de credenciales de usuario, perfiles, configuraciones de la cuenta, metadatos de las canciones, y los archivos de audio procesados. También debe permitir la recuperación, actualización y eliminación de datos de manera eficiente y segura. | @jdavilag2   | Usuario                |
+| RQ-03       | **Carga de Canciones**: Los usuarios deben poder cargar canciones en diversos formatos (MP3, WAV, AAC) desde su dispositivo móvil. El sistema debe admitir archivos de hasta 100MB y verificar la compatibilidad del formato del archivo antes de la carga. En caso de error, el sistema debe notificar al usuario con mensajes claros y sugerencias para solucionar problemas. | @jdavilag2   | Usuario                |
+| RQ-04       | **Selección del Tipo de Separación**: El sistema debe permitir a los usuarios seleccionar si desean separar las voces o los instrumentos de la canción cargada. Las opciones de selección deben ser claras y accesibles. La selección debe completarse antes de que se inicie el procesamiento de la canción, asegurando que el usuario pueda modificar su elección si es necesario. | @jdavilag2   | Usuario                |
+| RQ-05       | **Procesamiento de la Canción**: El sistema debe ser capaz de procesar la canción según la selección del usuario, ya sea para separar voces o instrumentos. Durante el procesamiento, debe mostrar un indicador de progreso para mantener al usuario informado sobre el estado del proceso. Además, debe permitir al usuario cancelar el procesamiento en cualquier momento, con notificaciones en caso de fallos y opciones para reintentar o revisar los archivos. | @jdavilag2   | Usuario                |
+| RQ-06       | **Reproducción del Resultado**: Una vez que el procesamiento de la canción esté completo, el sistema debe permitir al usuario reproducir el archivo resultante directamente dentro de la aplicación. Los controles de reproducción deben incluir opciones para reproducir, pausar y detener. Además, debe mostrar detalles relevantes del archivo procesado, como el nombre, la duración y el tipo de separación realizada. | @jdavilag2   | Usuario                |
+| RQ-07       | **Guardar y Compartir Resultados**: La aplicación debe permitir a los usuarios guardar el archivo de audio procesado en su dispositivo en formatos como MP3 o WAV. También debe integrar opciones para compartir el archivo a través de redes sociales y aplicaciones de mensajería como WhatsApp, Facebook e Instagram. El usuario debe tener la opción de renombrar el archivo antes de guardarlo o compartirlo. | @jdavilag2   | Usuario                |
+| RQ-08       | **Gestión de Archivos en la Aplicación**: Los usuarios deben tener la capacidad de gestionar sus archivos procesados dentro de la aplicación. Esto incluye ver todos los archivos procesados, eliminar múltiples archivos de una vez con confirmación previa, y renombrar archivos. La interfaz de gestión debe ser intuitiva y permitir una fácil manipulación de los archivos. | @jdavilag2   | Usuario                |
+| RQ-09       | **Interfaz de Usuario**: La aplicación debe proporcionar una interfaz intuitiva que guíe al usuario a través de cada etapa del proceso de separación de audio. La interfaz debe ser accesible y fácil de navegar, con colores y tipografías que faciliten la lectura. Debe ofrecer indicaciones claras en cada paso del proceso para asegurar una experiencia de usuario fluida y coherente. | @jdavilag2   | Usuario                |
+| RQ-10       | **Compatibilidad y Pruebas**: La aplicación debe ser compatible con las versiones más comunes de Android. Se debe realizar una prueba exhaustiva en una variedad de dispositivos con diferentes versiones de Android para garantizar que la aplicación funcione correctamente. La compatibilidad debe ser verificada para asegurar que la aplicación no tenga errores significativos en la mayoría de los dispositivos testeados. | @jdavilag2   | Usuario                |
