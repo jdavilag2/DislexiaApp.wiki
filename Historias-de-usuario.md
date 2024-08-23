@@ -3,20 +3,13 @@
 |--------|--------------------------------------------------------|
 | **Nombre**            | Registro de Usuario                                  |
 | **Descripción**       | Como usuario, quiero poder registrarme en la aplicación para acceder a sus funciones personalizadas. |
-| **Criterios de Aceptación** | - El sistema debe requerir un correo electrónico y contraseña válidos para el registro.<br>- El sistema debe enviar un correo de verificación tras el registro.<br>- El sistema debe informar al usuario si el correo ya está en uso. |
+| **Criterios de Aceptación** | - El sistema debe requerir un correo electrónico y contraseña válidos para el registro.<br> - La contraseña debe tener un mínimo de 8 caracteres, incluyendo letras y números.<br>- El sistema debe enviar un correo de verificación tras el registro.<br>- El sistema debe informar al usuario si el correo ya está en uso. |
 
 | **ID** | **HU002**                                              |
 |--------|--------------------------------------------------------|
 | **Nombre**            | Inicio de Sesión                                     |
 | **Descripción**       | Como usuario, quiero iniciar sesión en la aplicación para acceder a mis datos guardados. |
-| **Criterios de Aceptación** | - El sistema debe requerir un correo electrónico y contraseña válidos.<br>- El sistema debe mostrar un mensaje de error si las credenciales no son correctas.<br>- El sistema debe permitir la recuperación de la contraseña en caso de olvido. |
-
-
-| **ID**    | HU001                                                   |
-|-----------|----------------------------------------------------------|
-| **Nombre**| Registro y Autenticación de Usuarios                     |
-| **Descripción** | Como usuario, quiero registrarme y autenticarme en la aplicación para acceder a todas sus funcionalidades. |
-| **Criterios de Aceptación** | - El correo electrónico debe ser válido y único. <br> - La contraseña debe tener un mínimo de 8 caracteres, incluyendo letras y números. <br> - El sistema debe enviar un correo de verificación tras el registro. <br> - Debe existir un mecanismo para recuperar la contraseña. <br> - El sistema debe bloquear la cuenta tras 5 intentos fallidos. |
+| **Criterios de Aceptación** | - El sistema debe requerir un correo electrónico y contraseña válidos.<br>- El sistema debe mostrar un mensaje de error si las credenciales no son correctas.<br>- El sistema debe permitir la recuperación de la contraseña en caso de olvido.<br> - El sistema debe bloquear la cuenta tras 5 intentos fallidos. |
 
 | **ID**    | HU002                                                   |
 |-----------|----------------------------------------------------------|
