@@ -32,4 +32,22 @@
 |-----------|----------------------------------------------------------|
 | **Nombre**| Guardar y Compartir Resultados                           |
 | **Descripción** | Como usuario, quiero guardar y compartir el archivo procesado en mi dispositivo o redes sociales. |
-| **Criterios de Aceptación** | - Debe permitir guardar el archivo en formato MP3 o WAV. <br> - Debe integrarse con plataformas como WhatsApp, Facebook e Instagram para compartir el archivo. <br> - El sistema debe validar que el archivo guardado no esté vacío o corrupto. <br> - D
+| **Criterios de Aceptación** | - Debe permitir guardar el archivo en formato MP3 o WAV. <br> - Debe integrarse con plataformas como WhatsApp, Facebook e Instagram para compartir el archivo. <br> - El sistema debe validar que el archivo guardado no esté vacío o corrupto. <br> - Debe permitir renombrar el archivo antes de guardarlo o compartirlo. |
+
+| **ID**    | HU007                                                   |
+|-----------|----------------------------------------------------------|
+| **Nombre**| Gestión de Archivos                                      |
+| **Descripción** | Como usuario, quiero gestionar (eliminar, renombrar) mis archivos procesados dentro de la aplicación. |
+| **Criterios de Aceptación** | - Debe permitir ver todos los archivos procesados en una interfaz de gestión. <br> - Debe permitir la eliminación múltiple de archivos con confirmación previa. <br> - El sistema debe advertir al usuario si intenta eliminar un archivo que está en uso. <br> - Debe permitir renombrar archivos con validación para evitar duplicados. |
+
+| **ID**    | HU008                                                   |
+|-----------|----------------------------------------------------------|
+| **Nombre**| Interfaz de Usuario                                      |
+| **Descripción** | Como usuario, quiero una interfaz intuitiva que me guíe fácilmente a través del proceso de separación. |
+| **Criterios de Aceptación** | - La interfaz debe ser fácil de navegar con indicaciones claras en cada paso. <br> - La interfaz debe utilizar colores y tipografías que faciliten la lectura. <br> - La interfaz debe ser coherente y accesible en todos los dispositivos soportados. |
+
+| **ID**    | HU009                                                   |
+|-----------|----------------------------------------------------------|
+| **Nombre**| Compatibilidad en Dispositivos                           |
+| **Descripción** | Como usuario, quiero que la aplicación funcione en mi dispositivo Android o iOS sin problemas. |
+| **Criterios de Aceptación** | - La aplicación debe ser compatible con las versiones más comunes de Android e iOS. <br> - La aplicación debe funcionar sin errores en la mayoría de los dispositivos testeados. |
