@@ -5,6 +5,7 @@
 | **Nombre**              | **Correo**                  | **Rol**           |
 |-------------------------|-----------------------------|-------------------|
 | Juan Sebastian Davila Galvis | jdavilag2@ucentral.edu.co | Desarrollador     |
+| Juan Felipe Davila Galvis | jdavilag1@ucentral.edu.co | Desarrollador     |
 | Giovanny Alexander Brice¤o Riveros | gbricenor@ucentral.edu.co | Asesor           |
 
 ## Descripción General
