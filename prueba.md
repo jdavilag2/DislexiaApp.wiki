@@ -91,3 +91,50 @@ Equipo de Desarrollo – Proyecto Dislexia
 | CU-14   | Recuperación de Contraseña                   | Usuario registrado        | Permite recuperar el acceso en caso de olvido de la contraseña mediante correo.                  | RQ-13                       |
 | CU-15   | Administración de Usuarios                   | Administrador             | Permite gestionar usuarios: creación, edición, bloqueo o eliminación.                            | RQ-14                       |
 
+
+
+###  Caso de Uso: CU-01 - Registro de Usuario
+
+| Campo             | Descripción |
+|------------------|-------------|
+| **ID**           | CU-01 |
+| **Nombre**       | Registro de Usuario |
+| **Actor(es)**    | Usuario no registrado |
+| **Tipo**         | Principal |
+| **Resumen**      | Este caso de uso permite a los nuevos usuarios crear una cuenta en el sistema proporcionando sus datos personales, correo electrónico y contraseña. |
+| **Referencias**  | RQ-01 |
+| **Precondiciones** | - El usuario no debe tener una cuenta registrada.<br>- Debe contar con acceso a internet y un correo electrónico válido. |
+| **Postcondiciones** | - El usuario queda registrado en el sistema.<br>- Se envía un correo para verificar la cuenta antes de permitir el acceso. |
+
+####  Flujo Principal
+
+1. El usuario accede a la opción “Registrarse” desde la pantalla inicial.  
+2. El sistema presenta un formulario de registro.  
+3. El usuario completa los campos requeridos:  
+   - Nombre  
+   - Correo electrónico  
+   - Contraseña  
+   - Rol (niño, padre/tutor, terapeuta)  
+4. El usuario acepta los términos y condiciones y envía el formulario.  
+5. El sistema valida los datos ingresados (formato de correo, seguridad de contraseña, etc.).  
+6. Si son válidos, crea la cuenta y envía un correo de verificación.  
+7. Se muestra un mensaje indicando que debe confirmar su cuenta vía correo electrónico.
+
+####  Flujos Alternativos
+
+- **5A. Correo ya registrado**  
+  - El sistema informa que el correo ya está en uso y sugiere iniciar sesión o recuperar acceso.
+
+- **5B. Contraseña débil**  
+  - El sistema solicita ingresar una contraseña más segura.
+
+####  Excepciones
+
+- Falla en el envío del correo de verificación.  
+- Error de conexión a la base de datos.  
+- El usuario cierra el navegador antes de completar el proceso.
+
+####  Autor
+
+Equipo de Desarrollo – Proyecto Dislexia  
+**Fecha**: Mayo 2025
