@@ -482,3 +482,264 @@ Equipo de Desarrollo – ?
 Equipo de Desarrollo – ?
 **Fecha**: ?
 
+###  Caso de Uso: CU-10 - Visualización de Progreso del Niño
+
+| Campo             | Descripción |
+|------------------|-------------|
+| **ID**           | CU-10 |
+| **Nombre**       | Visualización de Progreso del Niño |
+| **Actor(es)**    | Terapeuta, Padre/Tutor |
+| **Tipo**         | Principal |
+| **Resumen**      | Este caso de uso permite a los terapeutas y padres/tutores consultar el progreso del niño a través de reportes gráficos, históricos de actividad, y resultados de ejercicios realizados. |
+| **Referencias**  | RQ-09 |
+| **Precondiciones** | - El actor debe haber iniciado sesión.<br>- Debe tener relación con al menos un niño en el sistema. |
+| **Postcondiciones** | - Se muestra información visual y detallada del avance del niño.<br>- El sistema registra la consulta para fines de seguimiento. |
+
+####  Flujo Principal
+
+1. El actor accede al módulo “Progreso” desde su panel principal.  
+2. El sistema muestra la lista de niños vinculados.  
+3. El usuario selecciona un niño.  
+4. El sistema carga el historial de actividades, resultados y evolución.  
+5. El usuario visualiza reportes, gráficas y comentarios del terapeuta (si aplica).  
+6. Puede filtrar por fechas, tipo de ejercicio o nivel de dificultad.  
+7. El sistema permite descargar o imprimir el informe si es necesario.
+
+####  Flujos Alternativos
+
+- **3A. Niño sin actividades registradas**  
+  - El sistema informa que aún no hay datos de progreso disponibles.
+
+- **6A. Filtros mal aplicados o sin resultados**  
+  - El sistema sugiere cambiar los parámetros o reiniciar la búsqueda.
+
+####  Excepciones
+
+- Error al cargar los datos desde la base.  
+- Usuario sin permisos para ver el progreso del niño seleccionado.  
+- Falla en la generación de gráficas o reportes.
+
+####  Autor
+
+Equipo de Desarrollo – ?
+**Fecha**: ?
+
+###  Caso de Uso: CU-11 - Registro de Retroalimentación del Terapeuta
+
+| Campo             | Descripción |
+|------------------|-------------|
+| **ID**           | CU-11 |
+| **Nombre**       | Registro de Retroalimentación del Terapeuta |
+| **Actor(es)**    | Terapeuta |
+| **Tipo**         | Secundario |
+| **Resumen**      | Este caso de uso permite al terapeuta ingresar comentarios cualitativos sobre el desempeño del niño, asociados a ejercicios, sesiones o periodos de trabajo específicos. |
+| **Referencias**  | RQ-10 |
+| **Precondiciones** | - El terapeuta debe haber iniciado sesión.<br>- Debe tener uno o más niños asignados.<br>- Debe existir actividad previa sobre la cual dar retroalimentación. |
+| **Postcondiciones** | - La retroalimentación queda registrada y visible para el padre o tutor.<br>- Puede ser consultada en el módulo de progreso. |
+
+####  Flujo Principal
+
+1. El terapeuta accede al módulo de retroalimentación desde su panel.  
+2. El sistema muestra la lista de niños vinculados.  
+3. El terapeuta selecciona un niño.  
+4. El sistema muestra los ejercicios o sesiones recientes del niño.  
+5. El terapeuta elige un elemento y accede a un formulario de retroalimentación.  
+6. Ingresa sus observaciones, sugerencias o comentarios.  
+7. El sistema guarda la retroalimentación y la asocia al elemento correspondiente.  
+8. Se notifica al padre/tutor de que hay un nuevo comentario disponible.
+
+####  Flujos Alternativos
+
+- **5A. No hay ejercicios o sesiones disponibles**  
+  - El sistema muestra un mensaje indicando que aún no hay contenido sobre el cual retroalimentar.
+
+- **6A. El terapeuta decide guardar como borrador**  
+  - El sistema guarda la retroalimentación sin publicarla hasta futura edición.
+
+####  Excepciones
+
+- Falla al guardar los datos en la base.  
+- Usuario sin permisos para escribir retroalimentación sobre el niño seleccionado.  
+- Desvinculación del terapeuta respecto al niño (acceso denegado).
+
+####  Autor
+
+Equipo de Desarrollo – ?
+**Fecha**: ?
+
+
+###  Caso de Uso: CU-12 - Gestión de Notificaciones del Sistema
+
+| Campo             | Descripción |
+|------------------|-------------|
+| **ID**           | CU-12 |
+| **Nombre**       | Gestión de Notificaciones del Sistema |
+| **Actor(es)**    | Todos los usuarios (niño, padre/tutor, terapeuta) |
+| **Tipo**         | Secundario |
+| **Resumen**      | Este caso de uso permite al sistema enviar notificaciones automáticas a los usuarios para informar sobre nuevas actividades, mensajes, comentarios o eventos relevantes. |
+| **Referencias**  | RQ-11 |
+| **Precondiciones** | - El usuario debe haber iniciado sesión al menos una vez.<br>- Debe tener elementos pendientes o nuevos relacionados con su perfil. |
+| **Postcondiciones** | - El usuario es informado oportunamente mediante una alerta visual o por correo (si está habilitado).<br>- Las notificaciones pueden marcarse como leídas. |
+
+####  Flujo Principal
+
+1. El sistema detecta un evento que requiere notificación (nuevo ejercicio, mensaje, comentario, etc.).  
+2. Se genera automáticamente una notificación asociada al usuario destinatario.  
+3. Al iniciar sesión, el usuario ve un icono o sección con notificaciones nuevas.  
+4. El usuario accede al módulo de notificaciones.  
+5. El sistema muestra el listado con fecha, tipo y breve descripción.  
+6. El usuario selecciona una notificación para ver más detalles.  
+7. El sistema marca la notificación como leída.
+
+####  Flujos Alternativos
+
+- **3A. El usuario ha habilitado notificaciones por correo**  
+  - El sistema también envía la notificación al correo electrónico registrado.
+
+- **5A. El usuario decide borrar una notificación**  
+  - El sistema permite eliminarla del historial personal.
+
+####  Excepciones
+
+- Falla en el envío de correo.  
+- Error en la generación de notificaciones.  
+- Usuario con notificaciones deshabilitadas por configuración.
+
+####  Autor
+
+Equipo de Desarrollo – ?
+**Fecha**: ?
+
+
+###  Caso de Uso: CU-13 - Configuración de Perfil de Usuario
+
+| Campo             | Descripción |
+|------------------|-------------|
+| **ID**           | CU-13 |
+| **Nombre**       | Configuración de Perfil de Usuario |
+| **Actor(es)**    | Todos los usuarios (niño, padre/tutor, terapeuta) |
+| **Tipo**         | Secundario |
+| **Resumen**      | Este caso de uso permite a los usuarios modificar sus datos personales, cambiar su contraseña, configurar preferencias del sistema y ajustar su información de contacto. |
+| **Referencias**  | RQ-12 |
+| **Precondiciones** | - El usuario debe haber iniciado sesión.<br>- Debe tener permisos para editar su perfil. |
+| **Postcondiciones** | - La información actualizada queda registrada correctamente.<br>- El usuario puede ver reflejados sus cambios al instante. |
+
+####  Flujo Principal
+
+1. El usuario accede a la sección "Mi perfil" desde su panel principal.  
+2. El sistema muestra un formulario con los datos actuales del usuario.  
+3. El usuario edita uno o más campos (nombre, correo, contraseña, preferencias, etc.).  
+4. El usuario guarda los cambios.  
+5. El sistema valida la información (formato de correo, seguridad de contraseña, etc.).  
+6. Si todo es correcto, guarda los cambios y notifica éxito.  
+7. El usuario vuelve a su panel con los cambios aplicados.
+
+####  Flujos Alternativos
+
+- **4A. El usuario cancela los cambios**  
+  - El sistema descarta la edición y vuelve al perfil sin alterar datos.
+
+- **5A. Validación fallida**  
+  - El sistema muestra mensajes de error e impide guardar hasta corregir.
+
+####  Excepciones
+
+- Error de conexión con la base de datos.  
+- Fallo de sesión caducada al intentar guardar.  
+- Cambios en correo que ya está registrado por otro usuario.
+
+####  Autor
+
+Equipo de Desarrollo – ? 
+**Fecha**: ?
+
+
+###  Caso de Uso: CU-14 - Recuperación de Contraseña
+
+| Campo             | Descripción |
+|------------------|-------------|
+| **ID**           | CU-14 |
+| **Nombre**       | Recuperación de Contraseña |
+| **Actor(es)**    | Usuario registrado |
+| **Tipo**         | Secundario |
+| **Resumen**      | Este caso de uso permite a los usuarios recuperar el acceso a su cuenta en caso de haber olvidado su contraseña, mediante un proceso seguro de verificación por correo electrónico. |
+| **Referencias**  | RQ-13 |
+| **Precondiciones** | - El usuario debe haber estado previamente registrado.<br>- Debe tener acceso al correo electrónico asociado a su cuenta. |
+| **Postcondiciones** | - El usuario recibe un enlace seguro para restablecer su contraseña.<br>- Puede ingresar al sistema con una nueva contraseña. |
+
+####  Flujo Principal
+
+1. El usuario accede a la opción "¿Olvidaste tu contraseña?" en la pantalla de inicio de sesión.  
+2. El sistema solicita el correo electrónico registrado.  
+3. El usuario introduce su correo y confirma.  
+4. El sistema verifica si el correo existe en la base de datos.  
+5. Si es válido, se envía un correo con un enlace de recuperación.  
+6. El usuario accede al enlace desde su correo y es redirigido a un formulario de nueva contraseña.  
+7. El usuario introduce y confirma la nueva contraseña.  
+8. El sistema valida la seguridad de la nueva contraseña y la guarda.  
+9. Se notifica al usuario que puede iniciar sesión con su nueva clave.
+
+####  Flujos Alternativos
+
+- **4A. Correo no registrado**  
+  - El sistema informa al usuario que el correo no está vinculado a ninguna cuenta.
+
+- **6A. Enlace expirado o inválido**  
+  - El sistema solicita generar uno nuevo.
+
+####  Excepciones
+
+- Fallo al enviar el correo de recuperación.  
+- Interrupción en el servidor de autenticación.  
+- Intentos excesivos (sistema bloquea temporalmente para proteger contra abuso).
+
+####  Autor
+
+Equipo de Desarrollo – ? 
+**Fecha**: ?
+
+
+###  Caso de Uso: CU-15 - Administración de Usuarios
+
+| Campo             | Descripción |
+|------------------|-------------|
+| **ID**           | CU-15 |
+| **Nombre**       | Administración de Usuarios |
+| **Actor(es)**    | Administrador |
+| **Tipo**         | Principal |
+| **Resumen**      | Este caso de uso permite al administrador gestionar las cuentas de todos los usuarios del sistema: creación, modificación, desactivación, y visualización de información relevante. |
+| **Referencias**  | RQ-14 |
+| **Precondiciones** | - El administrador debe haber iniciado sesión.<br>- Debe tener permisos activos para la gestión de cuentas. |
+| **Postcondiciones** | - Los cambios realizados sobre usuarios se reflejan inmediatamente en el sistema.<br>- Se registra la actividad administrativa para auditoría. |
+
+####  Flujo Principal
+
+1. El administrador accede al módulo “Gestión de Usuarios”.  
+2. El sistema muestra un listado con filtros (rol, estado, fecha de alta).  
+3. El administrador puede:  
+   a. Crear un nuevo usuario.  
+   b. Editar información de un usuario existente.  
+   c. Desactivar o eliminar una cuenta.  
+   d. Restablecer contraseña.  
+4. El sistema valida los datos ingresados.  
+5. Se guarda la acción y se actualiza la lista.  
+6. El sistema registra la operación en el historial de auditoría.
+
+####  Flujos Alternativos
+
+- **3A. Edición sin cambios**  
+  - El sistema detecta que no hubo modificaciones y cancela el guardado.
+
+- **3B. Creación de usuario con datos duplicados**  
+  - El sistema notifica conflicto y solicita corrección.
+
+####  Excepciones
+
+- Error al guardar cambios en la base.  
+- Usuario sin permisos suficientes.  
+- Desconexión del sistema durante la operación.
+
+####  Autor
+
+Equipo de Desarrollo – ? 
+**Fecha**: ?
