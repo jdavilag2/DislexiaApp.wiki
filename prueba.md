@@ -188,3 +188,51 @@ Equipo de Desarrollo – Proyecto Dislexia
 Equipo de Desarrollo – Proyecto Dislexia  
 **Fecha**: Mayo 2025
 
+###  Caso de Uso: CU-03 - Recuperación de Contraseña
+
+| Campo             | Descripción |
+|------------------|-------------|
+| **ID**           | CU-03 |
+| **Nombre**       | Recuperación de Contraseña |
+| **Actor(es)**    | Usuario registrado |
+| **Tipo**         | Secundario |
+| **Resumen**      | Este caso de uso permite a los usuarios que han olvidado su contraseña restablecerla mediante un enlace enviado a su correo electrónico registrado. |
+| **Referencias**  | RQ-02 |
+| **Precondiciones** | - El usuario debe haber registrado previamente un correo electrónico válido.<br>- El usuario debe tener acceso a su correo electrónico. |
+| **Postcondiciones** | - El usuario ha establecido una nueva contraseña.<br>- Se notifica al usuario sobre el cambio de contraseña exitoso. |
+
+####  Flujo Principal
+
+1. El usuario accede a la opción “¿Olvidaste tu contraseña?” en la pantalla de inicio de sesión.  
+2. El sistema solicita al usuario que ingrese su correo electrónico registrado.  
+3. El usuario introduce su correo y confirma la solicitud.  
+4. El sistema verifica si el correo está registrado.  
+5. Si es válido, el sistema envía un correo con un enlace seguro de recuperación.  
+6. El usuario accede al enlace desde su correo.  
+7. El sistema muestra un formulario para establecer una nueva contraseña.  
+8. El usuario ingresa y confirma la nueva contraseña.  
+9. El sistema guarda la nueva contraseña y redirige al usuario a la pantalla de inicio de sesión.
+
+####  Flujos Alternativos
+
+- **4A. Correo no registrado**  
+  - El sistema informa que el correo no se encuentra en la base de datos y ofrece volver al inicio de sesión o registrarse.
+
+- **5A. Fallo al enviar el correo**  
+  - El sistema informa que hubo un error al enviar el correo y sugiere intentar más tarde.
+
+- **7A. Enlace expirado o inválido**  
+  - El sistema informa que el enlace no es válido o ha expirado y ofrece reenviar el correo.
+
+####  Excepciones
+
+- Fallo de conexión a internet.  
+- Caída del servicio de correo electrónico.  
+- Manipulación del enlace de recuperación (token inválido).
+
+####  Autor
+
+Equipo de Desarrollo – Proyecto Dislexia  
+**Fecha**: Mayo 2025
+
+
