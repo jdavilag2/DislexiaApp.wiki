@@ -138,3 +138,53 @@ Equipo de Desarrollo – Proyecto Dislexia
 
 Equipo de Desarrollo – Proyecto Dislexia  
 **Fecha**: Mayo 2025
+
+###  Caso de Uso: CU-02 - Inicio de Sesión
+
+| Campo             | Descripción |
+|------------------|-------------|
+| **ID**           | CU-02 |
+| **Nombre**       | Inicio de Sesión |
+| **Actor(es)**    | Usuario registrado |
+| **Tipo**         | Principal |
+| **Resumen**      | Este caso de uso permite a los usuarios previamente registrados acceder al sistema utilizando su correo electrónico y contraseña. El sistema verifica las credenciales y, si son válidas, permite el acceso al entorno personalizado del usuario. |
+| **Referencias**  | RQ-01 |
+| **Precondiciones** | - El usuario debe haberse registrado previamente en el sistema.<br>- Debe tener acceso a internet y a la aplicación o plataforma del sistema. |
+| **Postcondiciones** | - El usuario queda autenticado y es redirigido a su panel principal.<br>- Se inicia una sesión segura en el sistema. |
+
+####  Flujo Principal
+
+1. El usuario accede a la pantalla de inicio de sesión.  
+2. El sistema solicita:  
+   - Correo electrónico  
+   - Contraseña  
+3. El usuario introduce sus credenciales y pulsa el botón “Iniciar sesión”.  
+4. El sistema valida las credenciales:  
+   - Verifica si el correo está registrado.  
+   - Verifica si la contraseña es correcta y corresponde al correo.  
+5. Si las credenciales son válidas, el sistema autentica al usuario.  
+6. Se redirige al usuario a su panel o área personalizada según su perfil (niño, terapeuta, padre, etc.).  
+7. Se registra la hora de inicio de sesión para auditoría y análisis.
+
+####  Flujos Alternativos
+
+- **4A. Correo no registrado**  
+  - El sistema informa que el correo no se encuentra en la base de datos y sugiere registrarse.
+
+- **4B. Contraseña incorrecta**  
+  - El sistema informa que la contraseña es incorrecta y permite intentarlo nuevamente.
+
+- **4C. Usuario no verificado**  
+  - Si el usuario no ha confirmado su correo tras el registro, se solicita verificar antes de permitir el acceso.
+
+####  Excepciones
+
+- Fallo de conexión a internet.  
+- Caída del servidor de autenticación o base de datos.  
+- Ataques de fuerza bruta (el sistema bloquea intentos excesivos y alerta al usuario).
+
+####  Autor
+
+Equipo de Desarrollo – Proyecto Dislexia  
+**Fecha**: Mayo 2025
+
