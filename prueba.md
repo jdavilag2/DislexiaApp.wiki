@@ -743,3 +743,21 @@ Equipo de Desarrollo – ?
 
 Equipo de Desarrollo – ? 
 **Fecha**: ?
+
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Campo | Tipo de Dato | Restricciones
+-- | -- | --
+id_usuario | INT | PRIMARY KEY, AUTO_INCREMENT
+nombre | VARCHAR(100) |  
+correo | VARCHAR(100) | UNIQUE, NOT NULL
+contraseña_hash | VARCHAR(255) | NOT NULL
+rol | ENUM | ('niño', 'padre', 'terapeuta', 'administrador'), NOT NULL
+fecha_registro | DATETIME | DEFAULT CURRENT_TIMESTAMP
+estado | BOOLEAN | DEFAULT TRUE
+
+</body></html><!--EndFragment-->
+</body>
+</html>
