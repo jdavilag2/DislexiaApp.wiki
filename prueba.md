@@ -72,3 +72,22 @@ Equipo de Desarrollo – Proyecto Dislexia
 | RQ-09 | **Interfaz de Usuario Amigable y Accesible**: La UI debe estar diseñada para niños y/o padres, con íconos grandes, colores suaves, tipografía legible y navegación intuitiva. Debe incluir instrucciones claras para cada sección. | @tuequipo | Usuario |
 | RQ-10 | **Compatibilidad y Escalabilidad**: El sistema debe estar desarrollado en tecnologías multiplataforma (ej. Python con interfaz web o móvil), y debe ser escalable para admitir múltiples usuarios simultáneamente. | @tuequipo | Usuario |
 
+
+| **ID**   | **Nombre del Caso de Uso**                  | **Actor Principal**       | **Descripción**                                                                                   | **Requerimientos Asociados** |
+|---------|----------------------------------------------|---------------------------|---------------------------------------------------------------------------------------------------|------------------------------|
+| CU-01   | Registro de Usuario                          | Usuario no registrado     | Permite crear una cuenta mediante correo, contraseña y selección de rol.                         | RQ-01                       |
+| CU-02   | Inicio de Sesión                             | Usuario registrado        | Permite acceder al sistema validando correo y contraseña.                                         | RQ-01                       |
+| CU-03   | Ver Ejercicios Disponibles                   | Niño                      | Muestra al niño los ejercicios asignados por el terapeuta o el sistema.                          | RQ-02                       |
+| CU-04   | Realizar Ejercicio                           | Niño                      | Permite resolver un ejercicio, registrar sus respuestas y obtener retroalimentación.             | RQ-03                       |
+| CU-05   | Revisar Progreso del Niño                    | Padre/Tutor, Terapeuta    | Permite visualizar el avance, resultados y estadísticas del niño.                                | RQ-04                       |
+| CU-06   | Crear y Asignar Ejercicios                   | Terapeuta                 | Permite crear ejercicios personalizados y asignarlos a niños específicos.                        | RQ-05                       |
+| CU-07   | Enviar Comentario o Retroalimentación        | Terapeuta, Padre/Tutor    | Permite enviar comentarios sobre el desempeño del niño.                                           | RQ-06                       |
+| CU-08   | Visualizar Comentarios Recibidos             | Niño, Padre/Tutor         | Permite ver retroalimentación enviada por adultos responsables.                                  | RQ-06                       |
+| CU-09   | Agendar Cita con Terapeuta                   | Padre/Tutor               | Permite solicitar y programar una sesión con un terapeuta.                                       | RQ-07                       |
+| CU-10   | Confirmar o Reprogramar Cita                 | Terapeuta                 | Permite gestionar citas agendadas por tutores.                                                    | RQ-08                       |
+| CU-11   | Visualizar Calendario de Actividades         | Todos los usuarios        | Muestra un calendario con ejercicios, citas y actividades programadas.                           | RQ-09                       |
+| CU-12   | Gestión de Notificaciones del Sistema        | Todos los usuarios        | Envía y muestra alertas sobre novedades, comentarios, tareas o recordatorios.                    | RQ-11                       |
+| CU-13   | Configuración de Perfil de Usuario           | Todos los usuarios        | Permite editar información personal, cambiar contraseña o configurar preferencias.               | RQ-12                       |
+| CU-14   | Recuperación de Contraseña                   | Usuario registrado        | Permite recuperar el acceso en caso de olvido de la contraseña mediante correo.                  | RQ-13                       |
+| CU-15   | Administración de Usuarios                   | Administrador             | Permite gestionar usuarios: creación, edición, bloqueo o eliminación.                            | RQ-14                       |
+
