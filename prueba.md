@@ -55,3 +55,20 @@
 ####  Autor:  
 Equipo de Desarrollo – Proyecto Dislexia  
 **Fecha**: Mayo 2025
+
+
+## 📋 Requerimientos del Sistema
+
+| **Código** | **Descripción** | **Rol** | **Usuario Funcional** |
+|------------|------------------|---------|------------------------|
+| RQ-01 | **Autenticación de Usuarios**: El sistema debe permitir el registro, inicio de sesión y recuperación de contraseña. El proceso de registro debe incluir validación de correo y contraseña segura. | @tuequipo | Usuario |
+| RQ-02 | **Gestión de Perfiles**: Cada usuario debe tener un perfil asociado, con datos como nombre, edad, tipo de dislexia (si aplica), historial de ejercicios y progreso. | @tuequipo | Usuario |
+| RQ-03 | **Base de Datos Segura**: La plataforma debe contar con una base de datos para almacenar usuarios, registros de escritura, resultados de análisis y progreso. Los datos deben ser encriptados y cumplir con normas básicas de protección de datos. | @tuequipo | Usuario |
+| RQ-04 | **Captura de Escritura Manuscrita**: El sistema debe permitir cargar imágenes de escritura infantil manuscrita (JPG, PNG) desde la cámara o galería del dispositivo. | @tuequipo | Usuario |
+| RQ-05 | **Reconocimiento de Texto (OCR Adaptativo)**: Una vez cargada la imagen, se debe aplicar un OCR entrenado o adaptado para escritura infantil, permitiendo extraer texto y detectar errores comunes asociados a la dislexia. | @tuequipo | Usuario |
+| RQ-06 | **Análisis Contextual de Errores**: El sistema debe comparar el texto reconocido con el texto esperado, identificando errores como omisiones, sustituciones, inversiones de letras y otros patrones relevantes en dislexia. | @tuequipo | Usuario |
+| RQ-07 | **Generación de Ejercicios Visuales Personalizados**: Basado en el tipo de error detectado, el sistema debe generar ejercicios visuales interactivos adaptados a las necesidades específicas del usuario, usando librerías gráficas con OpenCV. | @tuequipo | Usuario |
+| RQ-08 | **Historial y Progreso del Usuario**: El usuario debe poder ver su historial de ejercicios, errores comunes y mejoras a lo largo del tiempo, en forma de gráficas o reportes sencillos. | @tuequipo | Usuario |
+| RQ-09 | **Interfaz de Usuario Amigable y Accesible**: La UI debe estar diseñada para niños y/o padres, con íconos grandes, colores suaves, tipografía legible y navegación intuitiva. Debe incluir instrucciones claras para cada sección. | @tuequipo | Usuario |
+| RQ-10 | **Compatibilidad y Escalabilidad**: El sistema debe estar desarrollado en tecnologías multiplataforma (ej. Python con interfaz web o móvil), y debe ser escalable para admitir múltiples usuarios simultáneamente. | @tuequipo | Usuario |
+
