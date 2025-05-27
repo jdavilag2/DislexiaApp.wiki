@@ -761,3 +761,126 @@ estado | BOOLEAN | DEFAULT TRUE
 </body></html><!--EndFragment-->
 </body>
 </html>
+
+# 🗂️ Diseño de Base de Datos
+
+A continuación se describe el modelo de base de datos para el sistema de apoyo al diagnóstico y seguimiento de dislexia en niños.
+
+---
+
+## 🧑‍💼 Tabla: `Usuarios`
+
+| Campo             | Tipo de Dato | Restricciones                                |
+|------------------|--------------|----------------------------------------------|
+| id_usuario       | INT          | PRIMARY KEY, AUTO_INCREMENT                  |
+| nombre           | VARCHAR(100) |                                              |
+| correo           | VARCHAR(100) | UNIQUE, NOT NULL                             |
+| contraseña_hash  | VARCHAR(255) | NOT NULL                                     |
+| rol              | ENUM         | ('niño', 'padre', 'terapeuta', 'administrador'), NOT NULL |
+| fecha_registro   | DATETIME     | DEFAULT CURRENT_TIMESTAMP                    |
+| estado           | BOOLEAN      | DEFAULT TRUE                                 |
+
+---
+
+## 👤 Tabla: `Perfiles`
+
+| Campo           | Tipo de Dato | Restricciones                                |
+|----------------|--------------|----------------------------------------------|
+| id_perfil      | INT          | PRIMARY KEY, AUTO_INCREMENT                  |
+| id_usuario     | INT          | FOREIGN KEY → Usuarios(id_usuario), NOT NULL |
+| edad           | INT          |                                              |
+| tipo_dislexia  | VARCHAR(100) |                                              |
+| preferencias_ui| TEXT         |                                              |
+
+---
+
+## 👥 Tabla: `Niños_Terapeutas`
+
+| Campo         | Tipo de Dato | Restricciones                                |
+|---------------|--------------|----------------------------------------------|
+| id_terapeuta  | INT          | FOREIGN KEY → Usuarios(id_usuario)           |
+| id_niño       | INT          | FOREIGN KEY → Usuarios(id_usuario)           |
+| PRIMARY KEY   | -            | (id_terapeuta, id_niño)                      |
+
+---
+
+## 📝 Tabla: `Ejercicios`
+
+| Campo            | Tipo de Dato | Restricciones                                |
+|------------------|--------------|----------------------------------------------|
+| id_ejercicio     | INT          | PRIMARY KEY, AUTO_INCREMENT                  |
+| id_niño          | INT          | FOREIGN KEY → Usuarios(id_usuario)           |
+| id_terapeuta     | INT          | FOREIGN KEY → Usuarios(id_usuario)           |
+| titulo           | VARCHAR(100) |                                              |
+| instrucciones    | TEXT         |                                              |
+| tipo_actividad   | VARCHAR(50)  |                                              |
+| nivel_dificultad | VARCHAR(50)  |                                              |
+| fecha_creacion   | DATETIME     | DEFAULT CURRENT_TIMESTAMP                    |
+| fecha_limite     | DATE         |                                              |
+| estado           | ENUM         | ('pendiente', 'completado') DEFAULT 'pendiente' |
+
+---
+
+## 📩 Tabla: `Respuestas_Ejercicio`
+
+| Campo           | Tipo de Dato | Restricciones                                |
+|-----------------|--------------|----------------------------------------------|
+| id_respuesta    | INT          | PRIMARY KEY, AUTO_INCREMENT                  |
+| id_ejercicio    | INT          | FOREIGN KEY → Ejercicios(id_ejercicio)       |
+| id_niño         | INT          | FOREIGN KEY → Usuarios(id_usuario)           |
+| respuesta_texto | TEXT         |                                              |
+| fecha_respuesta | DATETIME     |                                              |
+| resultado_json  | JSON         |                                              |
+
+---
+
+## 💬 Tabla: `Retroalimentaciones`
+
+| Campo           | Tipo de Dato | Restricciones                                |
+|-----------------|--------------|----------------------------------------------|
+| id_feedback     | INT          | PRIMARY KEY, AUTO_INCREMENT                  |
+| id_respuesta    | INT          | FOREIGN KEY → Respuestas_Ejercicio(id_respuesta) |
+| id_terapeuta    | INT          | FOREIGN KEY → Usuarios(id_usuario)           |
+| comentario      | TEXT         |                                              |
+| fecha_comentario| DATETIME     | DEFAULT CURRENT_TIMESTAMP                    |
+| publicado       | BOOLEAN      | DEFAULT TRUE                                 |
+
+---
+
+## 🖼️ Tabla: `Imagenes_Escritura`
+
+| Campo           | Tipo de Dato | Restricciones                                |
+|-----------------|--------------|----------------------------------------------|
+| id_imagen       | INT          | PRIMARY KEY, AUTO_INCREMENT                  |
+| id_niño         | INT          | FOREIGN KEY → Usuarios(id_usuario)           |
+| ruta_archivo    | VARCHAR(255) |                                              |
+| fecha_subida    | DATETIME     | DEFAULT CURRENT_TIMESTAMP                    |
+| texto_extraido  | TEXT         |                                              |
+
+---
+
+## 🔔 Tabla: `Notificaciones`
+
+| Campo           | Tipo de Dato | Restricciones                                |
+|-----------------|--------------|----------------------------------------------|
+| id_notificacion | INT          | PRIMARY KEY, AUTO_INCREMENT                  |
+| id_usuario      | INT          | FOREIGN KEY → Usuarios(id_usuario)           |
+| tipo            | VARCHAR(50)  |                                              |
+| mensaje         | TEXT         |                                              |
+| leída           | BOOLEAN      | DEFAULT FALSE                                |
+| fecha_envio     | DATETIME     | DEFAULT CURRENT_TIMESTAMP                    |
+
+---
+
+## 🧾 Tabla: `Historial_Acciones`
+
+| Campo            | Tipo de Dato | Restricciones                                |
+|------------------|--------------|----------------------------------------------|
+| id_log           | INT          | PRIMARY KEY, AUTO_INCREMENT                  |
+| id_admin         | INT          | FOREIGN KEY → Usuarios(id_usuario)           |
+| tipo_accion      | VARCHAR(50)  |                                              |
+| entidad_afectada | VARCHAR(50)  |                                              |
+| id_entidad       | INT          |                                              |
+| descripcion      | TEXT         |                                              |
+| fecha_accion     | DATETIME     | DEFAULT CURRENT_TIMESTAMP                    |
+
