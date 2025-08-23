@@ -884,3 +884,33 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 | descripcion      | TEXT         |                                              |
 | fecha_accion     | DATETIME     | DEFAULT CURRENT_TIMESTAMP                    |
 
+
+
+
+
+# Requerimientos Funcionales del Proyecto OCR - Dislexia
+
+| Funcionalidad | Descripción | App | Modelo | Backend/BD |
+|---------------|-------------|-----|--------|------------|
+| **Usuarios** | Registro/Login (opcional) | ✅ | ❌ | ✅ (BD usuarios) |
+| Perfil del niño (edad, grado, etc.) | Datos básicos para contexto del análisis | ✅ | ❌ | ✅ (BD perfiles) |
+| **Subida de imágenes** | Subir foto/escaneo desde PC o celular | ✅ | ❌ | ✅ (BD almacenamiento ruta) |
+| Tomar foto desde cámara móvil | Usando cámara del navegador | ✅ | ❌ | ❌ |
+| Historial de imágenes subidas | Listado de imágenes por usuario | ✅ | ❌ | ✅ (BD imágenes) |
+| **Preprocesamiento** | Eliminación de ruido y fondo | ❌ | ✅ | ❌ |
+| Corrección trapezoidal/perspectiva | Normalización de la imagen | ❌ | ✅ | ❌ |
+| Segmentación de líneas/palabras | Separación para análisis OCR | ❌ | ✅ | ❌ |
+| **OCR** | Reconocimiento de texto manuscrito | ❌ | ✅ | ❌ |
+| Bounding boxes | Identificar palabras detectadas | ❌ | ✅ | ❌ |
+| Transcripción exacta (con errores) | Texto detectado tal cual está | ❌ | ✅ | ✅ (guardar transcripción) |
+| **Análisis** | Comparación con diccionario | ❌ | ✅ | ❌ |
+| Detección de errores comunes | Ej: b↔d, p↔q, omisiones | ❌ | ✅ | ❌ |
+| Métricas automáticas | % de errores, evolución temporal | ❌ | ✅ | ✅ (guardar métricas) |
+| **Resultados** | Mostrar texto OCR resaltado (verde/rojo) | ✅ | ❌ | ❌ |
+| Gráficas de errores | Errores por tipo y frecuencia | ✅ | ❌ | ✅ (consultar métricas en BD) |
+| Reporte descargable | PDF/Excel con resultados | ✅ | ❌ | ✅ (consulta a BD) |
+| **API / Integración** | API REST: recibe imágenes y devuelve JSON | ❌ | ❌ | ✅ |
+| Conexión App ↔ Modelo | Orquestación del flujo | ❌ | ❌ | ✅ |
+| **Gamificación (opcional)** | Juegos de refuerzo según errores detectados | ✅ | ❌ | ✅ (guardar progreso) |
+
+
