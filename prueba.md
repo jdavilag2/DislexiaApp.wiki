@@ -892,25 +892,25 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 
 | Funcionalidad | Descripción | App | Modelo | Backend/BD |
 |---------------|-------------|-----|--------|------------|
-| **Usuarios** | Registro/Login (opcional) | ✅ | ❌ | ✅ (BD usuarios) |
-| Perfil del niño (edad, grado, etc.) | Datos básicos para contexto del análisis | ✅ | ❌ | ✅ (BD perfiles) |
-| **Subida de imágenes** | Subir foto/escaneo desde PC o celular | ✅ | ❌ | ✅ (BD almacenamiento ruta) |
-| Tomar foto desde cámara móvil | Usando cámara del navegador | ✅ | ❌ | ❌ |
-| Historial de imágenes subidas | Listado de imágenes por usuario | ✅ | ❌ | ✅ (BD imágenes) |
-| **Preprocesamiento** | Eliminación de ruido y fondo | ❌ | ✅ | ❌ |
-| Corrección trapezoidal/perspectiva | Normalización de la imagen | ❌ | ✅ | ❌ |
-| Segmentación de líneas/palabras | Separación para análisis OCR | ❌ | ✅ | ❌ |
-| **OCR** | Reconocimiento de texto manuscrito | ❌ | ✅ | ❌ |
-| Bounding boxes | Identificar palabras detectadas | ❌ | ✅ | ❌ |
-| Transcripción exacta (con errores) | Texto detectado tal cual está | ❌ | ✅ | ✅ (guardar transcripción) |
-| **Análisis** | Comparación con diccionario | ❌ | ✅ | ❌ |
-| Detección de errores comunes | Ej: b↔d, p↔q, omisiones | ❌ | ✅ | ❌ |
-| Métricas automáticas | % de errores, evolución temporal | ❌ | ✅ | ✅ (guardar métricas) |
-| **Resultados** | Mostrar texto OCR resaltado (verde/rojo) | ✅ | ❌ | ❌ |
-| Gráficas de errores | Errores por tipo y frecuencia | ✅ | ❌ | ✅ (consultar métricas en BD) |
-| Reporte descargable | PDF/Excel con resultados | ✅ | ❌ | ✅ (consulta a BD) |
-| **API / Integración** | API REST: recibe imágenes y devuelve JSON | ❌ | ❌ | ✅ |
-| Conexión App ↔ Modelo | Orquestación del flujo | ❌ | ❌ | ✅ |
-| **Gamificación (opcional)** | Juegos de refuerzo según errores detectados | ✅ | ❌ | ✅ (guardar progreso) |
+| **Usuarios** | Registro/Login (opcional) | O | X | O (BD usuarios) |
+| Perfil del niño (edad, grado, etc.) | Datos básicos para contexto del análisis | O | X | O (BD perfiles) |
+| **Subida de imágenes** | Subir foto/escaneo desde PC o celular | O | X | O (BD almacenamiento ruta) |
+| Tomar foto desde cámara móvil | Usando cámara del navegador | O | X | X |
+| Historial de imágenes subidas | Listado de imágenes por usuario | O | X | O (BD imágenes) |
+| **Preprocesamiento** | Eliminación de ruido y fondo | X | O | X |
+| Corrección trapezoidal/perspectiva | Normalización de la imagen | X | O | X |
+| Segmentación de líneas/palabras | Separación para análisis OCR | X | O | X |
+| **OCR** | Reconocimiento de texto manuscrito | X | O | X |
+| Bounding boxes | Identificar palabras detectadas | X | O | X |
+| Transcripción exacta (con errores) | Texto detectado tal cual está | X | O | O (guardar transcripción) |
+| **Análisis** | Comparación con diccionario | X | O | X |
+| Detección de errores comunes | Ej: b↔d, p↔q, omisiones | X | O | X |
+| Métricas automáticas | % de errores, evolución temporal | X | O | O (guardar métricas) |
+| **Resultados** | Mostrar texto OCR resaltado (verde/rojo) | O | X | X |
+| Gráficas de errores | Errores por tipo y frecuencia | O | X | O (consultar métricas en BD) |
+| Reporte descargable | PDF/Excel con resultados | O | X | O (consulta a BD) |
+| **API / Integración** | API REST: recibe imágenes y devuelve JSON | X | X | O |
+| Conexión App ↔ Modelo | Orquestación del flujo | X | X | O |
+| **Gamificación (opcional)** | Juegos de refuerzo según errores detectados | O | X | O (guardar progreso) |
 
 
