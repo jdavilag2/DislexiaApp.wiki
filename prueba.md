@@ -892,7 +892,7 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 
 | Funcionalidad | Descripción | App | Modelo | Backend/BD |
 |---------------|-------------|-----|--------|------------|
-| **Usuarios** | Registro/Login | O | X | O (BD usuarios) |
+| **Usuarios** | Registro/Login | O | X | O  |
 | Perfil del niño (edad, grado, etc.) | Datos básicos para contexto del análisis | O | X | O  |
 | **Subida de imágenes** | Subir foto/escaneo desde PC o celular | O | X | O  |
 | Tomar foto desde cámara móvil | Usando cámara del navegador | O | X | X |
