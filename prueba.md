@@ -892,25 +892,25 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 
 | Funcionalidad | Descripción | App | Modelo | Backend/BD |
 |---------------|-------------|-----|--------|------------|
-| **Usuarios** | Registro/Login (opcional) | O | X | O (BD usuarios) |
-| Perfil del niño (edad, grado, etc.) | Datos básicos para contexto del análisis | O | X | O (BD perfiles) |
-| **Subida de imágenes** | Subir foto/escaneo desde PC o celular | O | X | O (BD almacenamiento ruta) |
+| **Usuarios** | Registro/Login | O | X | O (BD usuarios) |
+| Perfil del niño (edad, grado, etc.) | Datos básicos para contexto del análisis | O | X | O  |
+| **Subida de imágenes** | Subir foto/escaneo desde PC o celular | O | X | O  |
 | Tomar foto desde cámara móvil | Usando cámara del navegador | O | X | X |
-| Historial de imágenes subidas | Listado de imágenes por usuario | O | X | O (BD imágenes) |
+| Historial de imágenes subidas | Listado de imágenes por usuario | O | X | O  |
 | **Preprocesamiento** | Eliminación de ruido y fondo | X | O | X |
 | Corrección trapezoidal/perspectiva | Normalización de la imagen | X | O | X |
 | Segmentación de líneas/palabras | Separación para análisis OCR | X | O | X |
 | **OCR** | Reconocimiento de texto manuscrito | X | O | X |
 | Bounding boxes | Identificar palabras detectadas | X | O | X |
-| Transcripción exacta (con errores) | Texto detectado tal cual está | X | O | O (guardar transcripción) |
+| Transcripción exacta (con errores) | Texto detectado tal cual está | X | O | O  |
 | **Análisis** | Comparación con diccionario | X | O | X |
 | Detección de errores comunes | Ej: b↔d, p↔q, omisiones | X | O | X |
-| Métricas automáticas | % de errores, evolución temporal | X | O | O (guardar métricas) |
+| Métricas automáticas | % de errores, evolución temporal | X | O | O  |
 | **Resultados** | Mostrar texto OCR resaltado (verde/rojo) | O | X | X |
-| Gráficas de errores | Errores por tipo y frecuencia | O | X | O (consultar métricas en BD) |
-| Reporte descargable | PDF/Excel con resultados | O | X | O (consulta a BD) |
+| Gráficas de errores | Errores por tipo y frecuencia | O | X | O  |
+| Reporte descargable | PDF/Excel con resultados | O | X | O  |
 | **API / Integración** | API REST: recibe imágenes y devuelve JSON | X | X | O |
 | Conexión App ↔ Modelo | Orquestación del flujo | X | X | O |
-| **Gamificación (opcional)** | Juegos de refuerzo según errores detectados | O | X | O (guardar progreso) |
+| **Gamificación (opcional)** | Juegos de refuerzo según errores detectados | O | X | O  |
 
 
