@@ -911,6 +911,6 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 | Reporte descargable | PDF/Excel con resultados | O | X | O  |
 | **API / Integración** | API REST: recibe imágenes y devuelve JSON | X | X | O |
 | Conexión App ↔ Modelo | Orquestación del flujo | X | X | O |
-| **Gamificación ** | Ejercicios de refuerzo según errores detectados | O | X | O  |
+| **Gamificación** | Ejercicios de refuerzo según errores detectados | O | X | O  |
 
 
