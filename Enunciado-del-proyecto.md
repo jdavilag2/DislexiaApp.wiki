@@ -1,9 +1,8 @@
 ## Enunciado del Proyecto
 
-**TrackSplitter** es una aplicación móvil diseñada para quienes desean manipular y personalizar sus pistas de audio. Imagina la posibilidad de crear mezclas únicas y explorar nuevas versiones de tus canciones favoritas. Para lograr esto, **TrackSplitter** permite a los usuarios separar las voces y los instrumentos de las canciones directamente en la aplicación, facilitando la experimentación con remixes y adaptaciones musicales.
+**Dislexia App** es una aplicación web diseñada para apoyar la detección temprana y el acompañamiento en casos de dislexia infantil mediante el análisis automatizado de escritura manuscrita. Imagina un sistema que ayude a padres, docentes y especialistas a identificar patrones de errores en la escritura de los niños, brindando información valiosa para una intervención temprana y efectiva.
 
-**TrackSplitter** está diseñada para satisfacer estas necesidades, permitiendo a los usuarios cargar cualquier canción desde su dispositivo y elegir si desean separar las voces o los instrumentos. La funcionalidad de la aplicación está orientada a ser intuitiva y accesible, asegurando que los usuarios puedan realizar estas tareas de manera sencilla y sin complicaciones técnicas.
-
+Para lograr esto, **TrackSplitter** combina tecnologías de visión por computadora, OCR adaptativo y análisis contextual que permiten reconocer y evaluar textos escritos a mano. Con esta herramienta, los usuarios pueden subir imágenes de cuadernos o ejercicios realizados por los niños y recibir un análisis detallado que identifica posibles indicadores de dislexia, generando recomendaciones y ejercicios personalizados.
 
 ### Funcionalidades Clave:
 
