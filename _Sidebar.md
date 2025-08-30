@@ -1,7 +1,7 @@
 # DislexiaApp
 - [Home](Home)
 
-Bienvenido a la documentación de **Dislexia App**. Usa los enlaces a continuación para navegar por el contenido del Wiki.
+Bienvenido a la documentación de **DislexiaApp**. Usa los enlaces a continuación para navegar por el contenido del Wiki.
 
 ## Navegación
 
