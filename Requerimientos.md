@@ -2,7 +2,7 @@
 
 | **Código** | **Descripción** | **Rol Responsable** | **Usuario Funcional** |
 |------------|-----------------|---------------------|------------------------|
-| **RQ-01** | **Autenticación de Usuarios**: El sistema debe permitir a los usuarios registrarse, iniciar sesión y gestionar su cuenta para acceder a las funcionalidades de la plataforma. Debe incluir validación de correo y contraseñas seguras, así como la opción de recuperación de contraseña. | @stfanym | Usuario (Padre/Docente/Especialista) |
+| **RQ-01** | **Autenticación de Usuarios**: El sistema debe permitir a los usuarios registrarse, iniciar sesión y gestionar su cuenta para acceder a las funcionalidades de la plataforma. Debe incluir validación de correo y contraseñas seguras, así como la opción de recuperación de contraseña. | @cpinzonr@jdavilag1jdavilag2 | Usuario (Padre/Docente/Especialista) |
 | **RQ-02** | **Base de Datos**: Se debe implementar una base de datos para almacenar credenciales, imágenes cargadas, resultados de análisis, historiales y reportes. Debe garantizar la integridad y confidencialidad de la información, con encriptación y copias de seguridad. | @juanfelipedg | Usuario |
 | **RQ-03** | **Carga de Imágenes**: El sistema debe permitir cargar fotografías o escaneos de texto manuscrito en formatos JPG, PNG o PDF, con un tamaño máximo de 10MB. En caso de error, debe mostrar mensajes claros y sugerencias para corregirlo. | @juansebastiandg | Usuario |
 | **RQ-04** | **Procesamiento OCR**: El sistema debe extraer texto manuscrito mediante un modelo OCR optimizado para escritura infantil. Debe garantizar al menos un 85% de precisión inicial y manejar diferentes caligrafías. | @juanfelipedg | Usuario |
