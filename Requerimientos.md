@@ -1,7 +1,5 @@
 ## Requerimientos
 
-## **Requerimientos**
-
 | **Código** | **Descripción** | **Rol Responsable** | **Usuario Funcional** |
 |------------|-----------------|---------------------|------------------------|
 | **RQ-01** | **Autenticación de Usuarios**: El sistema debe permitir a los usuarios registrarse, iniciar sesión y gestionar su cuenta para acceder a las funcionalidades de la plataforma. Debe incluir validación de correo y contraseñas seguras, así como la opción de recuperación de contraseña. | @stfanym | Usuario (Padre/Docente/Especialista) |
