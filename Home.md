@@ -5,8 +5,8 @@
 | **Nombre**              | **Correo**                  | **Rol**           |
 |-------------------------|-----------------------------|-------------------|
 | stfany moreno samudio | smorenos1@ucentral.edu.co | Desarrollador     |
-| Juan Sebastian Davila Galvis | jdavilag1@ucentral.edu.co | Desarrollador     |
 | Juan Felipe Davila Galvis | jdavilag1@ucentral.edu.co | Desarrollador     |
+| Juan Sebastian Davila Galvis | jdavilag2@ucentral.edu.co | Desarrollador     |
 | Carlos Ivan Pinzon Romero | cpinzonr@ucentral.edu.co | Asesor           |
 
 ## Descripción General
