@@ -27,7 +27,7 @@ El objetivo principal es ofrecer una herramienta educativa innovadora que apoye 
 
 * Para tareas de mantenimiento → ramas chore/.
 
-##Ejemplo de nombres de ramas:
+## Ejemplo de nombres de ramas:
 
 * feature/registro-usuario
 
