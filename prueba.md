@@ -936,4 +936,15 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 | **Análisis Inteligente**            | Procesamiento de datos, IA para reconocimiento (texto, voz, patrones), generación de reportes. | **Iris**                         |
 | **Infraestructura Distribuida**     | Servidores en la
 
+### Tabla – Partes macro y funcionalidades de los sistemas base que nutren nuestro proyecto  
+
+| **Subsistema (Parte Macro)**        | **Funcionalidades Clave**                                                                 | **Sistema Fuente**                  |
+|-------------------------------------|--------------------------------------------------------------------------------------------|--------------------------------------|
+| **Gestión de Contenido Multimedia** | Almacenamiento y transmisión de video/audio, control de calidad, compresión y streaming.   | **Panopto**                         |
+| **Captura y Digitalización**        | Escaneo de apuntes físicos, OCR para convertir imágenes en texto editable.                 | **Microsoft Lens**                   |
+| **Organización de Notas**           | Clasificación, carpetas, etiquetas, búsquedas rápidas, sincronización en la nube.          | **Microsoft OneNote**                |
+| **Análisis Inteligente**            | Procesamiento de datos, IA para reconocimiento (texto, voz, patrones), generación de reportes. | **Iris**                         |
+| **Infraestructura Distribuida**     | Servidores en la nube, balanceo de carga, tolerancia a fallos, escalabilidad.              | **Panopto** y **Microsoft**          |
+| **Gestión de Archivos Digitales**   | Subida, clasificación, búsqueda de apuntes, materiales académicos y multimedia.            | **Panopto** y **OneNote**            |
+| **Monitoreo y Métricas**            | Registro de actividades, estadísticas de uso, seguimiento de aprendizaje y patrones.       | **Iris** y **Panopto**               |
 
