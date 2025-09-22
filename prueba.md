@@ -948,3 +948,16 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 | **Gestión de Archivos Digitales**   | Subida, clasificación, búsqueda de apuntes, materiales académicos y multimedia.            | **Panopto** y **OneNote**            |
 | **Monitoreo y Métricas**            | Registro de actividades, estadísticas de uso, seguimiento de aprendizaje y patrones.       | **Iris** y **Panopto**               |
 
+
+### Tabla – Partes no macro y funcionalidades de apoyo en los sistemas base  
+
+| **Subsistema (No Macro)**           | **Funcionalidades de Apoyo**                                                             | **Sistema Fuente**          |
+|-------------------------------------|------------------------------------------------------------------------------------------|-----------------------------|
+| **Autenticación y Control de Acceso** | Gestión de usuarios, inicio de sesión seguro, permisos y roles.                          | Microsoft, Panopto, Iris    |
+| **Interfaz de Usuario**             | Visualización de apuntes, reproductor de video, paneles interactivos.                    | Panopto, OneNote, Iris      |
+| **Sincronización y Backup**         | Copias de seguridad automáticas, sincronización en la nube, acceso multiplataforma.      | Microsoft OneNote, Panopto  |
+| **Integraciones Externas**          | Conexión con LMS, correo institucional, calendarios, otras apps educativas.              | Panopto, Microsoft          |
+| **Red de Comunicación**             | Protocolos de transmisión de datos, streaming en tiempo real, comunicación entre nodos.  | Panopto, Iris               |
+| **Seguridad y Cifrado**             | Protección de datos, cifrado en tránsito y en reposo, cumplimiento de normativas.        | Microsoft, Panopto, Iris    |
+| **Soporte Técnico y Escalabilidad** | Monitoreo de servidores, mantenimiento, escalado según demanda de usuarios.              | Microsoft Azure, Panopto    |
+
