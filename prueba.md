@@ -924,3 +924,16 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 | **DCOM (Distributed Component Object Model)** | Extensión de COM de Microsoft para comunicación de componentes distribuidos. | Modelo cliente-servidor con soporte a objetos distribuidos en Windows. | Permite que componentes de software interactúen a través de red. | Usa protocolos de Microsoft para invocar métodos remotos. | En aplicaciones Windows distribuidas. | Sistemas corporativos sobre Windows. | Integración de aplicaciones empresariales en Windows NT. |
 | **EJB (Enterprise JavaBeans)** | Componentes de servidor de Java para aplicaciones empresariales. | Basada en contenedores dentro de servidores de aplicaciones Java EE. | Proporciona servicios de transacciones, seguridad, persistencia. | El contenedor gestiona la ejecución de los EJBs de forma transparente. | En desarrollo de aplicaciones empresariales robustas. | Sistemas bancarios, ERP, CRM. | Una aplicación bancaria con EJB para gestionar transacciones seguras. |
 
+
+
+### Tabla – Partes macro y funcionalidades de los sistemas base que nutren nuestro proyecto  
+
+| **Subsistema (Parte Macro)**        | **Funcionalidades Clave**                                                                 | **Sistema Fuente**                  |
+|-------------------------------------|--------------------------------------------------------------------------------------------|--------------------------------------|
+| **Gestión de Contenido Multimedia** | Almacenamiento y transmisión de video/audio, control de calidad, compresión y streaming.   | **Panopto**                         |
+| **Captura y Digitalización**        | Escaneo de apuntes físicos, OCR para convertir imágenes en texto editable.                 | **Microsoft Lens**                   |
+| **Organización de Notas**           | Clasificación, carpetas, etiquetas, búsquedas rápidas, sincronización en la nube.          | **Microsoft OneNote**                |
+| **Análisis Inteligente**            | Procesamiento de datos, IA para reconocimiento (texto, voz, patrones), generación de reportes. | **Iris**                         |
+| **Infraestructura Distribuida**     | Servidores en la
+
+
