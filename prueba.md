@@ -961,3 +961,11 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 | **Seguridad y Cifrado**             | Protección de datos, cifrado en tránsito y en reposo, cumplimiento de normativas.        | Microsoft, Panopto, Iris    |
 | **Soporte Técnico y Escalabilidad** | Monitoreo de servidores, mantenimiento, escalado según demanda de usuarios.              | Microsoft Azure, Panopto    |
 
+| **Característica**       | **TCP**                                    | **UDP**                          |
+| ------------------------- | ------------------------------------------ | -------------------------------- |
+| Tipo de comunicación      | Orientada a la conexión                    | Sin conexión                     |
+| Fiabilidad                | Alta (garantiza entrega y orden)           | Baja (no garantiza entrega)      |
+| Velocidad                 | Menor, por la verificación y control       | Mayor, por su simplicidad        |
+| Uso típico                | Transferencia de archivos, web, correo     | Streaming, VoIP, videojuegos     |
+| Control de errores        | Sí                                         | No                               |
+| Orden de los datos        | Garantizado                                | No garantizado                   |
