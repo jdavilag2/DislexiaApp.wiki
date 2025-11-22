@@ -1013,3 +1013,48 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 | Pruebas de SEO y Accesibilidad      | Validan la indexación, metadatos, estructura del HTML y cumplimiento de métricas de accesibilidad.                            | Reportes SEO y WCAG generados por Lighthouse u otra herramienta.                                  |
 | Pruebas de Despliegue y Backup      | Verifican la correcta migración, respaldo y restauración del sistema en caso de fallo.                                        | Reporte de migración y restauración + evidencias de backups funcionales.                          |
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| No. | Tipo de prueba | Descricion deñ casp                              | Pasos de ejecucion                                                                   | Evidencia esperada                                         | Estado    |
+| --- | -------------- | ------------------------------------------------ | ------------------------------------------------------------------------------------ | ---------------------------------------------------------- | --------- |
+| 1   | Funcional      | Verificar carga de página principal              | 1\. Abrir la URL principal. 2. Esperar carga.                                        | Se muestra el título y estructura principal sin errores.   | Pendiente |
+| 2   | Funcional      | Verificar navegación entre secciones             | 1\. Clic en enlaces del menú. 2. Revisar cambio de sección.                          | La URL cambia y carga el contenido correcto.               | Pendiente |
+| 3   | Funcional      | Probar funcionamiento del botón “Iniciar Test”   | 1\. Entrar a la página principal. 2. Clic en “Iniciar Test”.                         | Carga la pantalla del test sin errores.                    | Pendiente |
+| 4   | UI/UX          | Verificar responsividad en móvil                 | 1\. Abrir DevTools. 2. Probar con resoluciones de móvil.                             | Elementos no se superponen y mantienen legibilidad.        | Pendiente |
+| 5   | UI/UX          | Verificar estados hover y foco de botones        | 1\. Pasar cursor por los botones. 2. Usar TAB para foco.                             | Botones cambian de estilo indicando interacción.           | Pendiente |
+| 6   | Rendimiento    | Evaluar LCP con Lighthouse                       | 1\. Abrir DevTools. 2. Ejecutar auditoría Lighthouse.                                | LCP menor a 2.5s o según estándar definido.                | Pendiente |
+| 7   | Rendimiento    | Probar CLS con Lighthouse                        | 1\. Ejecutar auditoría.                                                              | CLS < 0.1.                                                 | Pendiente |
+| 8   | Rendimiento    | Simular red lenta y evaluar carga                | 1\. Network → Throttling Slow 3G. 2. Refrescar.                                      | Página aún cargable y funcional.                           | Pendiente |
+| 9   | Funcional      | Registro: creación de usuario nuevo              | 1\. Ir a /register. 2. Llenar campos válidos. 3. Enviar formulario.                  | Usuario creado correctamente y mensaje de éxito.           | Pendiente |
+| 10  | Funcional      | Registro: validaciones de campos                 | 1\. Enviar formulario vacío. 2. Introducir correo inválido. 3. Contraseña corta.     | Deben aparecer mensajes de error específicos.              | Pendiente |
+| 11  | Funcional      | Registro: evitar duplicados                      | 1\. Registrar un correo ya existente.                                                | Mensaje de error “usuario ya existe” o equivalente.        | Pendiente |
+| 12  | Base de datos  | Verificar inserción correcta en la BD            | 1\. Realizar registro válido. 2. Revisar base de datos.                              | El usuario aparece en la tabla correspondiente.            | Pendiente |
+| 13  | Base de datos  | Integridad de datos al registrar                 | 1\. Registrar usuario. 2. Revisar campos: email, fecha, UID.                         | Los campos se almacenan completos y sin valores nulos.     | Pendiente |
+| 14  | Funcional      | Login: inicio de sesión con credenciales válidas | 1\. Ir a /login. 2. Ingresar correo y contraseña correctos.                          | Redirección a dashboard o pantalla principal del usuario.  | Pendiente |
+| 15  | Funcional      | Login: credenciales incorrectas                  | 1\. Ir a /login. 2. Ingresar contraseña incorrecta.                                  | Mensaje de error: “Credenciales inválidas”.                | Pendiente |
+| 16  | Funcional      | Login: usuario no registrado                     | 1\. Introducir correo que no existe en la base.                                      | Mensaje de error indicando que el usuario no se encuentra. | Pendiente |
+| 17  | Funcional      | Login: campos obligatorios                       | 1\. Dejar correo y contraseña vacíos. 2. Enviar formulario.                          | Deben aparecer mensajes: “Campo requerido”.                | Pendiente |
+| 18  | Seguridad      | Evitar acceso sin login a rutas protegidas       | 1\. Intentar acceder directamente a /dashboard sin iniciar sesión.                   | Debe redirigir a /login.                                   | Pendiente |
+| 19  | Seguridad      | Session / token correcto luego de login          | 1\. Iniciar sesión. 2. Revisar almacenamiento local/cookies.                         | Se genera token/session válida y segura.                   | Pendiente |
+| 20  | Seguridad      | Logout elimina sesión                            | 1\. Iniciar sesión. 2. Dar clic en “Cerrar sesión”. 3. Intentar volver a /dashboard. | El usuario ya no puede acceder; sesión eliminada.          | Pendiente |
