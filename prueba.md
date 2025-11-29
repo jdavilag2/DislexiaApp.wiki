@@ -1075,3 +1075,9 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 | **Ley 1098 del 2006, artículo 44, numeral 8** | Coordinar los apoyos pedagógicos, terapéuticos y tecnológicos necesarios para el acceso y la integración educativa del niño, niña o adolescente con discapacidad.                                                                                                          | Sí                      |
 | **Ley 1752 de 2015**                          | Cualquier distinción, exclusión o restricción por motivos de discapacidad que tenga el propósito o el efecto de obstaculizar o dejar sin efecto el reconocimiento, goce o ejercicio, en igualdad de condiciones, de todos los derechos humanos y libertades fundamentales. | Sí                      |
 | **Proyecto de ley 1098 del 2017**             | “Por medio del cual se crea la ley de inclusión educativa para las personas con dislexia, trastorno por déficit de atención con hiperactividad –TDAH– y otras dificultades de aprendizaje”.                                                                                | Tercer debate en cámara |
+
+| Edad Grupo | Ejercicios Específicos                                        | Patrones Detectados                                         | Score Riesgo |
+| ---------- | ------------------------------------------------------------- | ----------------------------------------------------------- | ------------ |
+| 7-12 años  | Lectura palabras fonéticas, inversión b/d/p/q, fluidez <60ppm | Sustituciones (gato=capo), omisiones silábicas              | Alto: >80pts |
+| 13-18 años | Comprensión inferencial, velocidad lectura académica          | Errores ortográficos complejos, relecturas excesivas        | Alto: >75pts |
+| 19-45 años | Escritura narrativa profesional, correos complejos            | Inversión números/secuencias, fluidez <120ppm textos densos | Alto: >70pts |
