@@ -1058,3 +1058,12 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 | 18  | Seguridad      | Evitar acceso sin login a rutas protegidas       | 1\. Intentar acceder directamente a /dashboard sin iniciar sesión.                   | Debe redirigir a /login.                                   | Pendiente |
 | 19  | Seguridad      | Session / token correcto luego de login          | 1\. Iniciar sesión. 2. Revisar almacenamiento local/cookies.                         | Se genera token/session válida y segura.                   | Pendiente |
 | 20  | Seguridad      | Logout elimina sesión                            | 1\. Iniciar sesión. 2. Dar clic en “Cerrar sesión”. 3. Intentar volver a /dashboard. | El usuario ya no puede acceder; sesión eliminada.          | Pendiente |
+
+| Factor      | Descripción                                                                                                                                     | Oportunidad/Proyecto                           |
+| ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| Político    | Ley Dislexia 2022, Circular MEN 020/2022 exigen cribado accesible [](https://disfam.org/portada/colombia-aprueba-su-ley-nacional-de-dislexia/)​ | Cumplimiento normativo vía web gratuita        |
+| Económico   | Costos privados altos ($70k-150k COP); 65% familias bajas ingresos sin acceso [](https://www.doctoralia.co/enfermedades/dislexia/bogota)​       | Reducción barreras con modelo freemium         |
+| Social      | Estigma + deserción 45% universitarios por DEA [](http://www.scielo.org.co/scielo.php?script=sci_arttext&pid=S0123-12942013000300004)​          | Sensibilización integrada en plataforma        |
+| Tecnológico | 85% cobertura web Bogotá; IA disponible (no local) [](https://www.changedyslexia.org/)​                                                         | Adaptación React/Supabase superior a Dytective |
+| Ecológico   | Bajo impacto (cloud eficiente vs. impresiones evaluaciones)                                                                                     | Sostenibilidad digital                         |
+| Legal       | Sentencia T-083/25 obliga apoyos superiores [](https://www.corteconstitucional.gov.co/relatoria/2025/t-083-25.htm)​                             | Alineación con derechos mínimos                |
