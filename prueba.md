@@ -57,7 +57,7 @@ Equipo de Desarrollo – Proyecto Dislexia
 **Fecha**: Mayo 2025
 
 
-## 📋 Requerimientos del Sistema
+##  Requerimientos del Sistema
 
 | **Código** | **Descripción** | **Rol** | **Usuario Funcional** |
 |------------|------------------|---------|------------------------|
@@ -762,13 +762,13 @@ estado | BOOLEAN | DEFAULT TRUE
 </body>
 </html>
 
-# 🗂️ Diseño de Base de Datos
+#  Diseño de Base de Datos
 
 A continuación se describe el modelo de base de datos para el sistema de apoyo al diagnóstico y seguimiento de dislexia en niños.
 
 ---
 
-## 🧑‍💼 Tabla: `Usuarios`
+##  Tabla: `Usuarios`
 
 | Campo             | Tipo de Dato | Restricciones                                |
 |------------------|--------------|----------------------------------------------|
@@ -782,7 +782,7 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 
 ---
 
-## 👤 Tabla: `Perfiles`
+##  Tabla: `Perfiles`
 
 | Campo           | Tipo de Dato | Restricciones                                |
 |----------------|--------------|----------------------------------------------|
@@ -794,7 +794,7 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 
 ---
 
-## 👥 Tabla: `Niños_Terapeutas`
+##  Tabla: `Niños_Terapeutas`
 
 | Campo         | Tipo de Dato | Restricciones                                |
 |---------------|--------------|----------------------------------------------|
@@ -804,7 +804,7 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 
 ---
 
-## 📝 Tabla: `Ejercicios`
+##  Tabla: `Ejercicios`
 
 | Campo            | Tipo de Dato | Restricciones                                |
 |------------------|--------------|----------------------------------------------|
@@ -821,7 +821,7 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 
 ---
 
-## 📩 Tabla: `Respuestas_Ejercicio`
+##  Tabla: `Respuestas_Ejercicio`
 
 | Campo           | Tipo de Dato | Restricciones                                |
 |-----------------|--------------|----------------------------------------------|
@@ -834,7 +834,7 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 
 ---
 
-## 💬 Tabla: `Retroalimentaciones`
+##  Tabla: `Retroalimentaciones`
 
 | Campo           | Tipo de Dato | Restricciones                                |
 |-----------------|--------------|----------------------------------------------|
@@ -847,7 +847,7 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 
 ---
 
-## 🖼️ Tabla: `Imagenes_Escritura`
+##  Tabla: `Imagenes_Escritura`
 
 | Campo           | Tipo de Dato | Restricciones                                |
 |-----------------|--------------|----------------------------------------------|
@@ -859,7 +859,7 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 
 ---
 
-## 🔔 Tabla: `Notificaciones`
+##  Tabla: `Notificaciones`
 
 | Campo           | Tipo de Dato | Restricciones                                |
 |-----------------|--------------|----------------------------------------------|
@@ -872,7 +872,7 @@ A continuación se describe el modelo de base de datos para el sistema de apoyo 
 
 ---
 
-## 🧾 Tabla: `Historial_Acciones`
+##  Tabla: `Historial_Acciones`
 
 | Campo            | Tipo de Dato | Restricciones                                |
 |------------------|--------------|----------------------------------------------|
